@@ -1,0 +1,880 @@
+{
+  "enemies": {
+    "FIRST WOODCUTTER": {
+      "appearances": [
+        {
+          "scene": 6,
+          "dexterity": 8,
+          "strength": 4
+        }
+      ]
+    },
+    "SECOND WOODCUTTER": {
+      "appearances": [
+        {
+          "scene": 6,
+          "dexterity": 6,
+          "strength": 7
+        }
+      ]
+    },
+    "FIRST BAT": {
+      "appearances": [
+        {
+          "scene": 16,
+          "dexterity": 10,
+          "strength": 4
+        }
+      ]
+    },
+    "SECOND BAT": {
+      "appearances": [
+        {
+          "scene": 16,
+          "dexterity": 8,
+          "strength": 8
+        }
+      ]
+    },
+    "THIRD BAT": {
+      "appearances": [
+        {
+          "scene": 16,
+          "dexterity": 8,
+          "strength": 6
+        }
+      ]
+    },
+    "ORC": {
+      "appearances": [
+        {
+          "scene": 33,
+          "dexterity": 9,
+          "strength": 8
+        },
+        {
+          "scene": 499,
+          "dexterity": 7,
+          "strength": 8
+        }
+      ]
+    },
+    "GOBLIN": {
+      "appearances": [
+        {
+          "scene": 33,
+          "dexterity": 7,
+          "strength": 8,
+          "loyalty": 6
+        },
+        {
+          "scene": 102,
+          "dexterity": 8,
+          "strength": 10,
+          "loyalty": 11
+        },
+        {
+          "scene": 192,
+          "dexterity": 7,
+          "strength": 9,
+          "loyalty": 12
+        },
+        {
+          "scene": 290,
+          "dexterity": 7,
+          "strength": 6,
+          "loyalty": 8
+        },
+        {
+          "scene": 539,
+          "dexterity": 4,
+          "strength": 8
+        }
+      ]
+    },
+    "DRAGON": {
+      "appearances": [
+        {
+          "scene": 37,
+          "dexterity": 10,
+          "strength": 6
+        },
+        {
+          "scene": 41,
+          "dexterity": 10,
+          "strength": 6
+        },
+        {
+          "scene": 316,
+          "dexterity": 12,
+          "strength": 8
+        }
+      ]
+    },
+    "FIRST GOBLIN": {
+      "appearances": [
+        {
+          "scene": 40,
+          "dexterity": 7,
+          "strength": 10,
+          "loyalty": 12
+        },
+        {
+          "scene": 532,
+          "dexterity": 8,
+          "strength": 10
+        }
+      ]
+    },
+    "SECOND GOBLIN": {
+      "appearances": [
+        {
+          "scene": 40,
+          "dexterity": 7,
+          "strength": 6,
+          "loyalty": 8
+        },
+        {
+          "scene": 532,
+          "dexterity": 6,
+          "strength": 8
+        },
+        {
+          "scene": 539,
+          "dexterity": 8,
+          "strength": 10
+        }
+      ]
+    },
+    "CHIEF OF THE GUARD": {
+      "appearances": [
+        {
+          "scene": 65,
+          "dexterity": 9,
+          "strength": 6
+        }
+      ]
+    },
+    "FEMALE VAMPIRE": {
+      "appearances": [
+        {
+          "scene": 93,
+          "dexterity": 11,
+          "strength": 14
+        }
+      ]
+    },
+    "GREEN KNIGHT": {
+      "appearances": [
+        {
+          "scene": 112,
+          "dexterity": 10,
+          "strength": 10
+        },
+        {
+          "scene": 309,
+          "dexterity": 10,
+          "strength": 10
+        }
+      ]
+    },
+    "FIRST BANDIT": {
+      "appearances": [
+        {
+          "scene": 123,
+          "dexterity": 9,
+          "strength": 4
+        }
+      ]
+    },
+    "SECOND BANDIT": {
+      "appearances": [
+        {
+          "scene": 123,
+          "dexterity": 7,
+          "strength": 8
+        }
+      ]
+    },
+    "THIRD BANDIT": {
+      "appearances": [
+        {
+          "scene": 123,
+          "dexterity": 6,
+          "strength": 6
+        }
+      ]
+    },
+    "FIRST GREEN KNIGHT": {
+      "appearances": [
+        {
+          "scene": 183,
+          "dexterity": 10,
+          "strength": 10
+        }
+      ]
+    },
+    "SECOND GREEN KNIGHT": {
+      "appearances": [
+        {
+          "scene": 183,
+          "dexterity": 10,
+          "strength": 10
+        }
+      ]
+    },
+    "MONKEY": {
+      "appearances": [
+        {
+          "scene": 215,
+          "dexterity": 10,
+          "strength": 10
+        },
+        {
+          "scene": 651,
+          "dexterity": 10,
+          "strength": 10
+        }
+      ]
+    },
+    "GHOST": {
+      "appearances": [
+        {
+          "scene": 243,
+          "dexterity": 10,
+          "strength": 8
+        }
+      ]
+    },
+    "SPIRIT OF THE DEAD": {
+      "appearances": [
+        {
+          "scene": 247,
+          "dexterity": 10,
+          "strength": 12
+        }
+      ]
+    },
+    "LION": {
+      "appearances": [
+        {
+          "scene": 257,
+          "dexterity": 9,
+          "strength": 14
+        }
+      ]
+    },
+    "HYENA": {
+      "appearances": [
+        {
+          "scene": 264,
+          "dexterity": 8,
+          "strength": 6
+        }
+      ]
+    },
+    "WATERMAN": {
+      "appearances": [
+        {
+          "scene": 326,
+          "dexterity": 9,
+          "strength": 8
+        }
+      ]
+    },
+    "FIRST ORC": {
+      "appearances": [
+        {
+          "scene": 328,
+          "dexterity": 8,
+          "strength": 8
+        },
+        {
+          "scene": 487,
+          "dexterity": 10,
+          "strength": 6
+        },
+        {
+          "scene": 647,
+          "dexterity": 9,
+          "strength": 6
+        }
+      ]
+    },
+    "SECOND ORC": {
+      "appearances": [
+        {
+          "scene": 328,
+          "dexterity": 7,
+          "strength": 8
+        },
+        {
+          "scene": 487,
+          "dexterity": 7,
+          "strength": 8,
+          "loyalty": 10
+        },
+        {
+          "scene": 647,
+          "dexterity": 8,
+          "strength": 8
+        }
+      ]
+    },
+    "TROLL": {
+      "appearances": [
+        {
+          "scene": 356,
+          "dexterity": 9,
+          "strength": 14
+        }
+      ]
+    },
+    "FIRST MAN": {
+      "appearances": [
+        {
+          "scene": 374,
+          "dexterity": 8,
+          "strength": 8
+        }
+      ]
+    },
+    "SECOND MAN": {
+      "appearances": [
+        {
+          "scene": 374,
+          "dexterity": 6,
+          "strength": 12
+        }
+      ]
+    },
+    "BARLAD DERT": {
+      "appearances": [
+        {
+          "scene": 483,
+          "dexterity": 14,
+          "strength": 12
+        }
+      ]
+    },
+    "THIRD ORC": {
+      "appearances": [
+        {
+          "scene": 487,
+          "dexterity": 7,
+          "strength": 8,
+          "loyalty": 10
+        },
+        {
+          "scene": 647,
+          "dexterity": 7,
+          "strength": 8
+        }
+      ]
+    },
+    "MERCHANT": {
+      "appearances": [
+        {
+          "scene": 518,
+          "dexterity": 6,
+          "strength": 12
+        }
+      ]
+    },
+    "WEREWOLF": {
+      "appearances": [
+        {
+          "scene": 528,
+          "dexterity": 9,
+          "strength": 10
+        }
+      ]
+    },
+    "SHE-BEAR": {
+      "appearances": [
+        {
+          "scene": 529,
+          "dexterity": 8,
+          "strength": 10
+        }
+      ]
+    },
+    "THE GREEN KNIGHT": {
+      "appearances": [
+        {
+          "scene": 543,
+          "dexterity": 11,
+          "strength": 14
+        },
+        {
+          "scene": 567,
+          "dexterity": 10,
+          "strength": 10
+        }
+      ]
+    },
+    "HARPY": {
+      "appearances": [
+        {
+          "scene": 553,
+          "dexterity": 10,
+          "strength": 12
+        }
+      ]
+    },
+    "GIANT SPIDER": {
+      "appearances": [
+        {
+          "scene": 558,
+          "dexterity": 8,
+          "strength": 8
+        },
+        {
+          "scene": 618,
+          "dexterity": 9,
+          "strength": 8
+        }
+      ]
+    },
+    "WOOD GOBLIN": {
+      "appearances": [
+        {
+          "scene": 563,
+          "dexterity": 6,
+          "strength": 8
+        }
+      ]
+    },
+    "COOK": {
+      "appearances": [
+        {
+          "scene": 604,
+          "dexterity": 8,
+          "strength": 10,
+          "loyalty": 12
+        }
+      ]
+    },
+    "SPIDER": {
+      "appearances": [
+        {
+          "scene": 606,
+          "dexterity": 8,
+          "strength": 8
+        }
+      ]
+    },
+    "FIRST KNIGHT": {
+      "appearances": [
+        {
+          "scene": 628,
+          "dexterity": 10,
+          "strength": 10
+        }
+      ]
+    },
+    "SECOND KNIGHT": {
+      "appearances": [
+        {
+          "scene": 628,
+          "dexterity": 10,
+          "strength": 10
+        }
+      ]
+    },
+    "THIRD KNIGHT": {
+      "appearances": [
+        {
+          "scene": 628,
+          "dexterity": 10,
+          "strength": 10
+        }
+      ]
+    },
+    "CAPTAIN OF THE KNIGHTS": {
+      "appearances": [
+        {
+          "scene": 628,
+          "dexterity": 12,
+          "strength": 14
+        }
+      ]
+    }
+  },
+  "items": {
+    "elegant bronze whistle": {
+      "modifier": -214,
+      "scenes": [
+        8,
+        623
+      ]
+    },
+    "golden whistle": {
+      "modifier": 156,
+      "scenes": [
+        34,
+        189,
+        520
+      ]
+    },
+    "small mirror": {
+      "modifier": -83,
+      "scenes": [
+        34
+      ]
+    },
+    "black castle": {
+      "modifier": 59,
+      "scenes": [
+        34,
+        520
+      ]
+    },
+    "backpack": {
+      "modifier": -287,
+      "scenes": [
+        58,
+        650
+      ]
+    },
+    "stork feather": {
+      "modifier": -28,
+      "scenes": [
+        66,
+        335,
+        453
+      ]
+    },
+    "dragon’s claw": {
+      "modifier": -382,
+      "scenes": [
+        67
+      ]
+    },
+    "king's neck": {
+      "modifier": -72,
+      "scenes": [
+        84
+      ]
+    },
+    "golden amulet": {
+      "modifier": 217,
+      "scenes": [
+        108
+      ]
+    },
+    "sword": {
+      "modifier": -177,
+      "scenes": [
+        126,
+        414
+      ]
+    },
+    "silver ring": {
+      "modifier": -105,
+      "scenes": [
+        187
+      ]
+    },
+    "shabby crimson jacket": {
+      "modifier": 58,
+      "scenes": [
+        187
+      ]
+    },
+    "gilded case": {
+      "modifier": -251,
+      "scenes": [
+        187
+      ]
+    },
+    "tinderbox": {
+      "modifier": 111,
+      "scenes": [
+        187
+      ]
+    },
+    "lamp": {
+      "modifier": 10,
+      "scenes": [
+        187
+      ]
+    },
+    "splendid diamond": {
+      "modifier": -189,
+      "scenes": [
+        189
+      ]
+    },
+    "ruby on your finger": {
+      "modifier": 49,
+      "scenes": [
+        196
+      ]
+    },
+    "silver whistle": {
+      "modifier": 313,
+      "scenes": [
+        239
+      ]
+    },
+    "finger": {
+      "modifier": 169,
+      "scenes": [
+        258
+      ]
+    },
+    "wealth is a rosary": {
+      "modifier": -187,
+      "scenes": [
+        281
+      ]
+    },
+    "bronze whistle": {
+      "modifier": -214,
+      "scenes": [
+        290,
+        484,
+        620,
+        626,
+        652
+      ]
+    },
+    "goddess of death orroba": {
+      "modifier": 109,
+      "scenes": [
+        335
+      ]
+    },
+    "golden orange": {
+      "modifier": 200,
+      "scenes": [
+        336
+      ]
+    },
+    "elegant ivory comb": {
+      "modifier": -255,
+      "scenes": [
+        349
+      ]
+    },
+    "pockets": {
+      "modifier": 214,
+      "scenes": [
+        356
+      ]
+    },
+    "fox pelt": {
+      "modifier": 17,
+      "scenes": [
+        367
+      ]
+    },
+    "gold necklace": {
+      "modifier": 152,
+      "scenes": [
+        384
+      ]
+    },
+    "flying falcon": {
+      "modifier": 45,
+      "scenes": [
+        408
+      ]
+    },
+    "flask with you": {
+      "modifier": -187,
+      "scenes": [
+        408
+      ]
+    },
+    "peacock feather": {
+      "modifier": 206,
+      "scenes": [
+        414,
+        436
+      ]
+    },
+    "beautiful piece of wood": {
+      "modifier": -46,
+      "scenes": [
+        448
+      ]
+    },
+    "skeleton key": {
+      "modifier": -156,
+      "scenes": [
+        448
+      ]
+    },
+    "horse blanket": {
+      "modifier": 59,
+      "scenes": [
+        448
+      ]
+    },
+    "shiny piece of metal": {
+      "modifier": -77,
+      "scenes": [
+        448
+      ]
+    },
+    "gold oyster": {
+      "modifier": 193,
+      "scenes": [
+        448
+      ]
+    },
+    "silver bracelet": {
+      "modifier": 76,
+      "scenes": [
+        448
+      ]
+    },
+    "deer hide": {
+      "modifier": -81,
+      "scenes": [
+        464
+      ]
+    },
+    "black arrow": {
+      "modifier": 55,
+      "scenes": [
+        471
+      ]
+    },
+    "cup with dice": {
+      "modifier": -78,
+      "scenes": [
+        484
+      ]
+    },
+    "leaf of vendoria": {
+      "modifier": 67,
+      "scenes": [
+        484
+      ]
+    },
+    "copper bracelet": {
+      "modifier": 223,
+      "scenes": [
+        484
+      ]
+    },
+    "little mirror": {
+      "modifier": -83,
+      "scenes": [
+        520
+      ]
+    },
+    "amulet": {
+      "modifier": -131,
+      "scenes": [
+        528
+      ]
+    },
+    "shape of a leaf": {
+      "modifier": 29,
+      "scenes": [
+        563
+      ]
+    },
+    "flint": {
+      "modifier": 111,
+      "scenes": [
+        573
+      ]
+    },
+    "small copper key": {
+      "modifier": -164,
+      "scenes": [
+        620
+      ]
+    },
+    "is a candlestick": {
+      "modifier": 277,
+      "scenes": [
+        639
+      ]
+    },
+    "whip": {
+      "modifier": -24,
+      "scenes": [
+        639
+      ]
+    },
+    "rope": {
+      "modifier": 172,
+      "scenes": [
+        639
+      ]
+    }
+  },
+  "spells": {
+    "Swimming": [
+      {
+        "scene": 4,
+        "target": 596
+      },
+      {
+        "scene": 212,
+        "target": 5
+      }
+    ],
+    "Fire": [
+      {
+        "scene": 16,
+        "target": 557
+      },
+      {
+        "scene": 37,
+        "target": 344
+      },
+      {
+        "scene": 370,
+        "target": 538
+      },
+      {
+        "scene": 513,
+        "target": 41
+      }
+    ],
+    "Levitation": [
+      {
+        "scene": 70,
+        "target": 273
+      },
+      {
+        "scene": 78,
+        "target": 111
+      },
+      {
+        "scene": 212,
+        "target": 625
+      },
+      {
+        "scene": 517,
+        "target": 625
+      },
+      {
+        "scene": 566,
+        "target": 78
+      }
+    ],
+    "Illusion": [
+      {
+        "scene": 409,
+        "target": 280
+      },
+      {
+        "scene": 538,
+        "target": 370
+      }
+    ]
+  },
+  "outcomes": {
+    "victory": 1,
+    "game_over": 39,
+    "other": 615
+  }
+}

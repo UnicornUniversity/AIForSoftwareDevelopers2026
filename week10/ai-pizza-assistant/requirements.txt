@@ -1,0 +1,7 @@
+# AI Pizza Assistant - runtime dependencies.
+# Python 3.11+ recommended. HermiT (bundled with owlready2) also needs Java 8+.
+rdflib>=7.0,<8
+owlready2>=0.46,<0.52
+openai>=1.40,<2
+streamlit>=1.49,<2
+python-dotenv>=1.0,<2

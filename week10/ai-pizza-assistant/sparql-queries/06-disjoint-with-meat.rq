@@ -1,0 +1,20 @@
+# Which topping categories are declared disjoint with MeatTopping?
+#
+# The ontology states this with one owl:AllDisjointClasses axiom over the eight
+# topping categories. There is no direct owl:disjointWith triple for every
+# pair, so the query walks the RDF list of members of the group that contains
+# MeatTopping.
+#
+# Expected: 7 rows - the other seven topping categories.
+
+PREFIX pizza: <http://www.co-ode.org/ontologies/pizza/pizza.owl#>
+PREFIX owl:   <http://www.w3.org/2002/07/owl#>
+PREFIX rdf:   <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+
+SELECT DISTINCT ?class WHERE {
+  ?group a owl:AllDisjointClasses ;
+         owl:members/rdf:rest*/rdf:first pizza:MeatTopping ;
+         owl:members/rdf:rest*/rdf:first ?class .
+  FILTER (?class != pizza:MeatTopping)
+}
+ORDER BY ?class

@@ -1,0 +1,151 @@
+# Hand-audited world knowledge that `scenes.json` cannot express.
+#
+# Every entry here is a deliberate correction to the cartridge, not a guess.
+# The crawler reports `source: derived` vs `source: override` for every edge so
+# the audit trail stays visible.  When the parser learns to emit one of these
+# edges itself, delete the matching entry.
+
+# ---------------------------------------------------------------------------
+# Item aliases
+# ---------------------------------------------------------------------------
+# The prompt names an item differently from the catalog.  Values are the
+# signed modifiers the book attaches to that item (the numbers in parentheses).
+item_aliases:
+  talisman: [-131]          # catalog: "amulet" at scene 528
+  silver vessel: [-57]      # scene 650; scene 58's (-287) is an empty vessel
+  gold ring: [214]          # found on the Troll at scene 356
+  gold amulet: [217]        # catalog: "golden amulet" at scene 108
+
+# ---------------------------------------------------------------------------
+# Offering names the parser attached to the wrong noun
+# ---------------------------------------------------------------------------
+# "you can put it in your backpack (- 57)" — the number belongs to the vessel,
+# not the backpack.  Keyed by "<scene>:<offering index>".
+offering_renames:
+  "650:0": silver vessel
+  "58:0": empty silver vessel
+  "356:0": gold ring          # parser attached the modifier to "pockets"
+
+# ---------------------------------------------------------------------------
+# Knowledge flags
+# ---------------------------------------------------------------------------
+# Flags granted on arrival.  Scene 95 teaches the castle password ("Hobgoblin")
+# and the -197 offset rule; scene 582 teaches the code phrase "Shield of
+# Darkness".  Neither is an inventory item, so the parser cannot model them.
+grants:
+  95: [password_hobgoblin]
+  582: [password_shield]
+  169: [wizard_dead]        # arrived over Barlad's body, however he died
+  324: [princess_awake]     # the ruby ring wakes her
+  475: [princess_awake]     # the golden orange wakes her
+
+# ---------------------------------------------------------------------------
+# Extra gates (flag -> target)
+# ---------------------------------------------------------------------------
+# Scene 319: "If you know the password, use it" gives no number.
+# 319 - 197 = 122, and 122 is the "Hobgoblin" scene.
+gates:
+  - scene: 319
+    requires_flag: password_hobgoblin
+    target: 122
+    label: "Speak the password: Hobgoblin"
+    source: "scene 95 teaches the password and the -197 offset"
+  # Scene 388: "perhaps you have a gold ring or a gold amulet? Then use them."
+  # The prompts are questions, so the item-gate deriver skipped them.
+  - scene: 388
+    requires_modifier: 214
+    target: 602
+    label: "Turn the Gold Ring on your finger"
+    source: "scene 388 names the gold ring as a way to kill Barlad"
+  - scene: 388
+    requires_modifier: 217
+    target: 605
+    label: "Touch the Golden Amulet"
+    source: "scene 388 names the gold amulet as a way to kill Barlad"
+  # Scene 355: "A gold ring? A bronze whistle? Prayer beads?" — the rosary.
+  - scene: 355
+    requires_modifier: -187
+    target: 168
+    label: "Show the rosary"
+    source: "scene 355 lists prayer beads; scene 168 shows the rosary"
+  - scene: 355
+    requires_modifier: 214
+    target: 569
+    label: "Show the gold ring"
+    source: "scene 355 lists a gold ring; 355 + 214 = 569"
+  # Scene 283: the same gold ring, but this checkpoint is a trap (569/497 -> 648).
+  - scene: 283
+    requires_modifier: 214
+    target: 497
+    label: "Show the gold ring"
+    source: "scene 283 lists a gold ring; 283 + 214 = 497"
+
+# ---------------------------------------------------------------------------
+# Choice corrections
+# ---------------------------------------------------------------------------
+# The parser gates every residual exit of a combat scene behind `combat_won`.
+# Some of those branches are pre-combat alternatives.  Fields here replace the
+# parser's values; omitted fields are left untouched.
+choice_overrides:
+  169:                         # victory needs both Barlad dead and the Princess awake
+    c1:
+      requires: {flag: princess_awake}
+  324:                         # "The sorcerer is dead" -> 655
+    c1:
+      requires: {flag: wizard_dead}
+  475:                         # "If the wizard is still alive" / "If he is dead"
+    c1:
+      requires: {not_flag: wizard_dead}
+    c2:
+      requires: {flag: wizard_dead}
+  565:                         # the three code phrases are a written quiz
+    c2:
+      requires: {flag: password_shield}
+  257:
+    c1:                        # "If you know the password phrase ... 565"
+      requires: {flag: password_shield}
+  215:
+    c1:                        # "If you prefer the Fire spell" -> 651
+      requires: {spell: Fire}
+      consumes: {spell: Fire}
+      skips: [combat]
+  558:
+    c1:                        # "If you want to use the Fire spell" -> 410
+      requires: {spell: Fire}
+      consumes: {spell: Fire}
+      skips: [combat]
+  567:                         # the parser missed "spell of Dexterity (395)" word order
+    c1:
+      requires: {spell: Dexterity}
+      consumes: {spell: Dexterity}
+      skips: [combat]
+    c2:
+      requires: {spell: Weakness}
+      consumes: {spell: Weakness}
+      skips: [combat]
+    c3:
+      requires: {spell: Fire}
+      consumes: {spell: Fire}
+      skips: [combat]
+  247:
+    c1:                        # "During the battle you may try to run away" -> 83
+      requires: null
+      skips: [combat]
+  326:
+    c2:                        # "During the fight you may leave ... and run away" -> 504
+      requires: null
+      skips: [combat]
+
+# ---------------------------------------------------------------------------
+# Item-gate consumption
+# ---------------------------------------------------------------------------
+# Gates whose target scene gives the item away (mirror to the harpy, comb to the
+# harem mistress, vessel opened, ...).  Keyed by "<scene>:<target>".
+consumed_item_gates:
+  - "553:470"   # toss the little mirror to the Harpy
+  - "551:468"   # give the little mirror to the harem mistress
+  - "551:420"   # the mistress takes the Talisman to her room
+  - "551:296"   # offer the comb
+  - "301:244"   # tear the lid off the silver vessel
+  - "225:144"   # throw the deer hide into the cage
+  - "275:475"   # cut the golden orange open

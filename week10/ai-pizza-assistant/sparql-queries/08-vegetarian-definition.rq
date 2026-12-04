@@ -1,0 +1,28 @@
+# How is VegetarianPizza defined?
+#
+# The definition is an owl:equivalentClass axiom containing an intersection:
+#   Pizza and not (hasTopping some FishTopping)
+#         and not (hasTopping some MeatTopping)
+#
+# The query walks the RDF list (intersectionOf) and, for each part, reads the
+# complement and the restriction. The ?part of the first row is the class
+# Pizza; the other two rows are negated restrictions.
+#
+# Expected: 3 rows - one positive part (Pizza) and two "NOT" restrictions.
+
+PREFIX pizza: <http://www.co-ode.org/ontologies/pizza/pizza.owl#>
+PREFIX owl:   <http://www.w3.org/2002/07/owl#>
+PREFIX rdf:   <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX rdfs:  <http://www.w3.org/2000/01/rdf-schema#>
+
+SELECT ?part ?negated ?onProperty ?filler WHERE {
+  pizza:VegetarianPizza owl:equivalentClass ?axiom .
+  ?axiom owl:intersectionOf/rdf:rest*/rdf:first ?part .
+  OPTIONAL {
+    ?part owl:complementOf ?negation .
+    ?negation owl:onProperty ?onProperty ;
+              owl:someValuesFrom ?filler .
+  }
+  BIND (IF(BOUND(?negation), "NOT", "positive") AS ?negated)
+}
+ORDER BY ?part

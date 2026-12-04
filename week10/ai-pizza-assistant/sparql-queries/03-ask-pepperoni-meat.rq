@@ -1,0 +1,14 @@
+# Is PeperoniSausageTopping a kind of MeatTopping?
+#
+# ASK returns a boolean, not a table. Protégé shows the answer as true/false.
+# Note that this works without the reasoner: the property path follows the
+# asserted rdfs:subClassOf edges directly.
+#
+# Expected: true.
+
+PREFIX pizza: <http://www.co-ode.org/ontologies/pizza/pizza.owl#>
+PREFIX rdfs:  <http://www.w3.org/2000/01/rdf-schema#>
+
+ASK {
+  pizza:PeperoniSausageTopping rdfs:subClassOf* pizza:MeatTopping
+}

@@ -1,0 +1,270 @@
+# Concrete pizza recipes for the AI Pizza Assistant.
+#
+# The recipes and topping individuals here are application data, not part of
+# the original Stanford Pizza Ontology. Toppings are typed with the original
+# ontology's topping classes wherever one exists; the only added classes are
+# app:BasilTopping and app:UnclassifiedTopping (see pizza_extension.owl).
+#
+# Why every recipe has its own topping individuals
+# ------------------------------------------------
+# The original ontology declares pizza:hasTopping as an
+# owl:InverseFunctionalProperty (a topping belongs to at most one pizza,
+# because isToppingOf is functional). Sharing one app:tomato individual across
+# twelve recipes would therefore make the merged ontology INCONSISTENT. Each
+# listed topping is a physical topping on that one pizza, so each gets its own
+# individual, e.g. app:margherita_tomato. This is a property of the source
+# ontology, not a workaround.
+#
+# Why complete recipes carry a cardinality restriction
+# ---------------------------------------------------
+# app:ingredientsComplete is true when the listed toppings are the whole list.
+# A complete recipe also gets an owl:cardinality restriction on hasTopping
+# equal to the number of listed toppings. With N toppings asserted and
+# "exactly N" in the ontology, no unlisted topping can be a filler in any
+# model: the topping list is closed. That closure is what lets HermiT prove
+# the negative needed for pizza:VegetarianPizza (no meat topping, no fish
+# topping). Incomplete recipes deliberately omit the restriction, which is how
+# the open-world assumption shows up in the data.
+#
+# Two classes in the original ontology are unsatisfiable by design (IceCream
+# and CheeseyVegetableTopping). The report states that; nothing here "fixes" it.
+
+@prefix app:   <https://example.org/ai-pizza-assistant#> .
+@prefix pizza: <http://www.co-ode.org/ontologies/pizza/pizza.owl#> .
+@prefix owl:   <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs:  <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd:   <http://www.w3.org/2001/XMLSchema#> .
+
+#################################################################
+# Complete recipes (closed topping list)
+#################################################################
+
+app:recipe_margherita
+    a app:Recipe,
+      [ a owl:Restriction ;
+        owl:onProperty pizza:hasTopping ;
+        owl:cardinality "3"^^xsd:nonNegativeInteger ] ;
+    rdfs:label "Margherita" ;
+    app:basedOnNamedPizza pizza:Margherita ;
+    app:ingredientsComplete true ;
+    pizza:hasTopping app:margherita_tomato,
+                     app:margherita_mozzarella,
+                     app:margherita_basil .
+
+[] a owl:AllDifferent ;
+   owl:members ( app:margherita_tomato app:margherita_mozzarella app:margherita_basil ) .
+
+app:margherita_tomato      a pizza:TomatoTopping ;     rdfs:label "Tomato" .
+app:margherita_mozzarella  a pizza:MozzarellaTopping ; rdfs:label "Mozzarella" .
+app:margherita_basil       a app:BasilTopping ;        rdfs:label "Basil" .
+
+app:recipe_funghi
+    a app:Recipe,
+      [ a owl:Restriction ;
+        owl:onProperty pizza:hasTopping ;
+        owl:cardinality "3"^^xsd:nonNegativeInteger ] ;
+    rdfs:label "Funghi" ;
+    app:basedOnNamedPizza pizza:Mushroom ;
+    app:ingredientsComplete true ;
+    pizza:hasTopping app:funghi_tomato,
+                     app:funghi_mozzarella,
+                     app:funghi_mushroom .
+
+[] a owl:AllDifferent ;
+   owl:members ( app:funghi_tomato app:funghi_mozzarella app:funghi_mushroom ) .
+
+app:funghi_tomato      a pizza:TomatoTopping ;     rdfs:label "Tomato" .
+app:funghi_mozzarella  a pizza:MozzarellaTopping ; rdfs:label "Mozzarella" .
+app:funghi_mushroom    a pizza:MushroomTopping ;   rdfs:label "Mushroom" .
+
+app:recipe_olive_onion
+    a app:Recipe,
+      [ a owl:Restriction ;
+        owl:onProperty pizza:hasTopping ;
+        owl:cardinality "4"^^xsd:nonNegativeInteger ] ;
+    rdfs:label "Olive & Onion" ;
+    app:ingredientsComplete true ;
+    pizza:hasTopping app:olive_onion_tomato,
+                     app:olive_onion_mozzarella,
+                     app:olive_onion_olive,
+                     app:olive_onion_onion .
+
+[] a owl:AllDifferent ;
+   owl:members ( app:olive_onion_tomato app:olive_onion_mozzarella
+                 app:olive_onion_olive app:olive_onion_onion ) .
+
+app:olive_onion_tomato      a pizza:TomatoTopping ;     rdfs:label "Tomato" .
+app:olive_onion_mozzarella  a pizza:MozzarellaTopping ; rdfs:label "Mozzarella" .
+app:olive_onion_olive       a pizza:OliveTopping ;      rdfs:label "Olive" .
+app:olive_onion_onion       a pizza:OnionTopping ;      rdfs:label "Onion" .
+
+app:recipe_pepperoni
+    a app:Recipe,
+      [ a owl:Restriction ;
+        owl:onProperty pizza:hasTopping ;
+        owl:cardinality "3"^^xsd:nonNegativeInteger ] ;
+    rdfs:label "Pepperoni" ;
+    app:ingredientsComplete true ;
+    pizza:hasTopping app:pepperoni_tomato,
+                     app:pepperoni_mozzarella,
+                     app:pepperoni_pepperoni .
+
+[] a owl:AllDifferent ;
+   owl:members ( app:pepperoni_tomato app:pepperoni_mozzarella app:pepperoni_pepperoni ) .
+
+app:pepperoni_tomato      a pizza:TomatoTopping ;          rdfs:label "Tomato" .
+app:pepperoni_mozzarella  a pizza:MozzarellaTopping ;      rdfs:label "Mozzarella" .
+app:pepperoni_pepperoni   a pizza:PeperoniSausageTopping ; rdfs:label "Pepperoni" .
+
+app:recipe_quattro_formaggi
+    a app:Recipe,
+      [ a owl:Restriction ;
+        owl:onProperty pizza:hasTopping ;
+        owl:cardinality "3"^^xsd:nonNegativeInteger ] ;
+    rdfs:label "Quattro Formaggi" ;
+    app:basedOnNamedPizza pizza:QuattroFormaggi ;
+    app:ingredientsComplete true ;
+    pizza:hasTopping app:quattro_mozzarella,
+                     app:quattro_parmesan,
+                     app:quattro_gorgonzola .
+
+[] a owl:AllDifferent ;
+   owl:members ( app:quattro_mozzarella app:quattro_parmesan app:quattro_gorgonzola ) .
+
+app:quattro_mozzarella  a pizza:MozzarellaTopping ; rdfs:label "Mozzarella" .
+app:quattro_parmesan    a pizza:ParmesanTopping ;   rdfs:label "Parmesan" .
+app:quattro_gorgonzola  a pizza:GorgonzolaTopping ; rdfs:label "Gorgonzola" .
+
+app:recipe_prosciutto
+    a app:Recipe,
+      [ a owl:Restriction ;
+        owl:onProperty pizza:hasTopping ;
+        owl:cardinality "3"^^xsd:nonNegativeInteger ] ;
+    rdfs:label "Prosciutto" ;
+    app:ingredientsComplete true ;
+    pizza:hasTopping app:prosciutto_tomato,
+                     app:prosciutto_mozzarella,
+                     app:prosciutto_ham .
+
+[] a owl:AllDifferent ;
+   owl:members ( app:prosciutto_tomato app:prosciutto_mozzarella app:prosciutto_ham ) .
+
+app:prosciutto_tomato      a pizza:TomatoTopping ;     rdfs:label "Tomato" .
+app:prosciutto_mozzarella  a pizza:MozzarellaTopping ; rdfs:label "Mozzarella" .
+app:prosciutto_ham         a pizza:HamTopping ;        rdfs:label "Ham" .
+
+app:recipe_frutti_di_mare
+    a app:Recipe,
+      [ a owl:Restriction ;
+        owl:onProperty pizza:hasTopping ;
+        owl:cardinality "3"^^xsd:nonNegativeInteger ] ;
+    rdfs:label "Frutti di Mare" ;
+    app:basedOnNamedPizza pizza:FruttiDiMare ;
+    app:ingredientsComplete true ;
+    pizza:hasTopping app:frutti_tomato,
+                     app:frutti_mozzarella,
+                     app:frutti_seafood .
+
+[] a owl:AllDifferent ;
+   owl:members ( app:frutti_tomato app:frutti_mozzarella app:frutti_seafood ) .
+
+app:frutti_tomato      a pizza:TomatoTopping ;       rdfs:label "Tomato" .
+app:frutti_mozzarella  a pizza:MozzarellaTopping ;   rdfs:label "Mozzarella" .
+app:frutti_seafood     a pizza:MixedSeafoodTopping ; rdfs:label "Mixed Seafood" .
+
+app:recipe_vegetarian_special
+    a app:Recipe,
+      [ a owl:Restriction ;
+        owl:onProperty pizza:hasTopping ;
+        owl:cardinality "5"^^xsd:nonNegativeInteger ] ;
+    rdfs:label "Vegetarian Special" ;
+    app:ingredientsComplete true ;
+    pizza:hasTopping app:vegetarian_tomato,
+                     app:vegetarian_mozzarella,
+                     app:vegetarian_mushroom,
+                     app:vegetarian_olive,
+                     app:vegetarian_onion .
+
+[] a owl:AllDifferent ;
+   owl:members ( app:vegetarian_tomato app:vegetarian_mozzarella
+                 app:vegetarian_mushroom app:vegetarian_olive
+                 app:vegetarian_onion ) .
+
+app:vegetarian_tomato      a pizza:TomatoTopping ;     rdfs:label "Tomato" .
+app:vegetarian_mozzarella  a pizza:MozzarellaTopping ; rdfs:label "Mozzarella" .
+app:vegetarian_mushroom    a pizza:MushroomTopping ;   rdfs:label "Mushroom" .
+app:vegetarian_olive       a pizza:OliveTopping ;      rdfs:label "Olive" .
+app:vegetarian_onion       a pizza:OnionTopping ;      rdfs:label "Onion" .
+
+app:recipe_giardiniera
+    a app:Recipe,
+      [ a owl:Restriction ;
+        owl:onProperty pizza:hasTopping ;
+        owl:cardinality "5"^^xsd:nonNegativeInteger ] ;
+    rdfs:label "Giardiniera" ;
+    app:basedOnNamedPizza pizza:Giardiniera ;
+    app:ingredientsComplete true ;
+    pizza:hasTopping app:giardiniera_tomato,
+                     app:giardiniera_mozzarella,
+                     app:giardiniera_artichoke,
+                     app:giardiniera_garlic,
+                     app:giardiniera_rocket .
+
+[] a owl:AllDifferent ;
+   owl:members ( app:giardiniera_tomato app:giardiniera_mozzarella
+                 app:giardiniera_artichoke app:giardiniera_garlic
+                 app:giardiniera_rocket ) .
+
+app:giardiniera_tomato     a pizza:TomatoTopping ;     rdfs:label "Tomato" .
+app:giardiniera_mozzarella a pizza:MozzarellaTopping ; rdfs:label "Mozzarella" .
+app:giardiniera_artichoke  a pizza:ArtichokeTopping ;  rdfs:label "Artichoke" .
+app:giardiniera_garlic     a pizza:GarlicTopping ;     rdfs:label "Garlic" .
+app:giardiniera_rocket     a pizza:RocketTopping ;     rdfs:label "Rocket" .
+
+# Complete, but one ingredient has no vegetarian classification. The app has
+# all the facts it asked for and still cannot confirm vegetarian status.
+app:recipe_zaatar
+    a app:Recipe,
+      [ a owl:Restriction ;
+        owl:onProperty pizza:hasTopping ;
+        owl:cardinality "3"^^xsd:nonNegativeInteger ] ;
+    rdfs:label "Za'atar Garden" ;
+    app:ingredientsComplete true ;
+    pizza:hasTopping app:zaatar_tomato,
+                     app:zaatar_mozzarella,
+                     app:zaatar_blend .
+
+[] a owl:AllDifferent ;
+   owl:members ( app:zaatar_tomato app:zaatar_mozzarella app:zaatar_blend ) .
+
+app:zaatar_tomato      a pizza:TomatoTopping ;       rdfs:label "Tomato" .
+app:zaatar_mozzarella  a pizza:MozzarellaTopping ;   rdfs:label "Mozzarella" .
+app:zaatar_blend       a app:UnclassifiedTopping ;   rdfs:label "Za'atar blend" .
+
+#################################################################
+# Incomplete recipes — the open-world demonstration
+#################################################################
+
+app:recipe_house
+    a app:Recipe ;
+    rdfs:label "House Pizza (incomplete list)" ;
+    app:ingredientsComplete false ;
+    pizza:hasTopping app:house_tomato,
+                     app:house_mozzarella .
+
+app:house_tomato      a pizza:TomatoTopping ;     rdfs:label "Tomato" .
+app:house_mozzarella  a pizza:MozzarellaTopping ; rdfs:label "Mozzarella" .
+
+app:recipe_chefs_special
+    a app:Recipe ;
+    rdfs:label "Chef's Special (incomplete list)" ;
+    app:ingredientsComplete false ;
+    pizza:hasTopping app:chefs_tomato,
+                     app:chefs_mozzarella,
+                     app:chefs_mushroom,
+                     app:chefs_olive .
+
+app:chefs_tomato      a pizza:TomatoTopping ;     rdfs:label "Tomato" .
+app:chefs_mozzarella  a pizza:MozzarellaTopping ; rdfs:label "Mozzarella" .
+app:chefs_mushroom    a pizza:MushroomTopping ;   rdfs:label "Mushroom" .
+app:chefs_olive       a pizza:OliveTopping ;      rdfs:label "Olive" .

@@ -1,0 +1,277 @@
+{
+  "available": true,
+  "consistent": true,
+  "error": null,
+  "generated_at": "2026-11-11T19:32:49Z",
+  "inferred_superclasses": {
+    "http://www.co-ode.org/ontologies/pizza/pizza.owl#American": [
+      "http://www.co-ode.org/ontologies/pizza/pizza.owl#CheeseyPizza",
+      "http://www.co-ode.org/ontologies/pizza/pizza.owl#InterestingPizza",
+      "http://www.co-ode.org/ontologies/pizza/pizza.owl#MeatyPizza"
+    ],
+    "http://www.co-ode.org/ontologies/pizza/pizza.owl#AmericanHot": [
+      "http://www.co-ode.org/ontologies/pizza/pizza.owl#CheeseyPizza",
+      "http://www.co-ode.org/ontologies/pizza/pizza.owl#InterestingPizza",
+      "http://www.co-ode.org/ontologies/pizza/pizza.owl#MeatyPizza",
+      "http://www.co-ode.org/ontologies/pizza/pizza.owl#SpicyPizza"
+    ],
+    "http://www.co-ode.org/ontologies/pizza/pizza.owl#Cajun": [
+      "http://www.co-ode.org/ontologies/pizza/pizza.owl#CheeseyPizza",
+      "http://www.co-ode.org/ontologies/pizza/pizza.owl#InterestingPizza",
+      "http://www.co-ode.org/ontologies/pizza/pizza.owl#NonVegetarianPizza",
+      "http://www.co-ode.org/ontologies/pizza/pizza.owl#SpicyPizza"
+    ],
+    "http://www.co-ode.org/ontologies/pizza/pizza.owl#CajunSpiceTopping": [
+      "http://www.co-ode.org/ontologies/pizza/pizza.owl#SpicyTopping"
+    ],
+    "http://www.co-ode.org/ontologies/pizza/pizza.owl#Capricciosa": [
+      "http://www.co-ode.org/ontologies/pizza/pizza.owl#CheeseyPizza",
+      "http://www.co-ode.org/ontologies/pizza/pizza.owl#InterestingPizza",
+      "http://www.co-ode.org/ontologies/pizza/pizza.owl#MeatyPizza"
+    ],
+    "http://www.co-ode.org/ontologies/pizza/pizza.owl#Caprina": [
+      "http://www.co-ode.org/ontologies/pizza/pizza.owl#CheeseyPizza",
+      "http://www.co-ode.org/ontologies/pizza/pizza.owl#InterestingPizza",
+      "http://www.co-ode.org/ontologies/pizza/pizza.owl#VegetarianPizzaEquivalent1"
+    ],
+    "http://www.co-ode.org/ontologies/pizza/pizza.owl#CheeseTopping": [
+      "http://www.co-ode.org/ontologies/pizza/pizza.owl#VegetarianTopping"
+    ],
+    "http://www.co-ode.org/ontologies/pizza/pizza.owl#CheeseyPizza": [
+      "http://www.co-ode.org/ontologies/pizza/pizza.owl#Pizza"
+    ],
+    "http://www.co-ode.org/ontologies/pizza/pizza.owl#Country": [
+      "http://www.co-ode.org/ontologies/pizza/pizza.owl#DomainConcept"
+    ],
+    "http://www.co-ode.org/ontologies/pizza/pizza.owl#Fiorentina": [
+      "http://www.co-ode.org/ontologies/pizza/pizza.owl#CheeseyPizza",
+      "http://www.co-ode.org/ontologies/pizza/pizza.owl#InterestingPizza",
+      "http://www.co-ode.org/ontologies/pizza/pizza.owl#VegetarianPizzaEquivalent1"
+    ],
+    "http://www.co-ode.org/ontologies/pizza/pizza.owl#FourSeasons": [
+      "http://www.co-ode.org/ontologies/pizza/pizza.owl#CheeseyPizza",
+      "http://www.co-ode.org/ontologies/pizza/pizza.owl#InterestingPizza",
+      "http://www.co-ode.org/ontologies/pizza/pizza.owl#MeatyPizza"
+    ],
+    "http://www.co-ode.org/ontologies/pizza/pizza.owl#FruitTopping": [
+      "http://www.co-ode.org/ontologies/pizza/pizza.owl#VegetarianTopping"
+    ],
+    "http://www.co-ode.org/ontologies/pizza/pizza.owl#FruttiDiMare": [
+      "http://www.co-ode.org/ontologies/pizza/pizza.owl#InterestingPizza",
+      "http://www.co-ode.org/ontologies/pizza/pizza.owl#NonVegetarianPizza"
+    ],
+    "http://www.co-ode.org/ontologies/pizza/pizza.owl#Giardiniera": [
+      "http://www.co-ode.org/ontologies/pizza/pizza.owl#CheeseyPizza",
+      "http://www.co-ode.org/ontologies/pizza/pizza.owl#InterestingPizza",
+      "http://www.co-ode.org/ontologies/pizza/pizza.owl#VegetarianPizzaEquivalent1"
+    ],
+    "http://www.co-ode.org/ontologies/pizza/pizza.owl#HerbSpiceTopping": [
+      "http://www.co-ode.org/ontologies/pizza/pizza.owl#VegetarianTopping"
+    ],
+    "http://www.co-ode.org/ontologies/pizza/pizza.owl#HotGreenPepperTopping": [
+      "http://www.co-ode.org/ontologies/pizza/pizza.owl#SpicyTopping"
+    ],
+    "http://www.co-ode.org/ontologies/pizza/pizza.owl#HotSpicedBeefTopping": [
+      "http://www.co-ode.org/ontologies/pizza/pizza.owl#SpicyTopping"
+    ],
+    "http://www.co-ode.org/ontologies/pizza/pizza.owl#InterestingPizza": [
+      "http://www.co-ode.org/ontologies/pizza/pizza.owl#Pizza"
+    ],
+    "http://www.co-ode.org/ontologies/pizza/pizza.owl#JalapenoPepperTopping": [
+      "http://www.co-ode.org/ontologies/pizza/pizza.owl#SpicyTopping"
+    ],
+    "http://www.co-ode.org/ontologies/pizza/pizza.owl#LaReine": [
+      "http://www.co-ode.org/ontologies/pizza/pizza.owl#CheeseyPizza",
+      "http://www.co-ode.org/ontologies/pizza/pizza.owl#InterestingPizza",
+      "http://www.co-ode.org/ontologies/pizza/pizza.owl#MeatyPizza"
+    ],
+    "http://www.co-ode.org/ontologies/pizza/pizza.owl#Margherita": [
+      "http://www.co-ode.org/ontologies/pizza/pizza.owl#CheeseyPizza",
+      "http://www.co-ode.org/ontologies/pizza/pizza.owl#VegetarianPizzaEquivalent1"
+    ],
+    "http://www.co-ode.org/ontologies/pizza/pizza.owl#MeatyPizza": [
+      "http://www.co-ode.org/ontologies/pizza/pizza.owl#NonVegetarianPizza"
+    ],
+    "http://www.co-ode.org/ontologies/pizza/pizza.owl#Mushroom": [
+      "http://www.co-ode.org/ontologies/pizza/pizza.owl#CheeseyPizza",
+      "http://www.co-ode.org/ontologies/pizza/pizza.owl#InterestingPizza",
+      "http://www.co-ode.org/ontologies/pizza/pizza.owl#VegetarianPizzaEquivalent1"
+    ],
+    "http://www.co-ode.org/ontologies/pizza/pizza.owl#Napoletana": [
+      "http://www.co-ode.org/ontologies/pizza/pizza.owl#CheeseyPizza",
+      "http://www.co-ode.org/ontologies/pizza/pizza.owl#InterestingPizza",
+      "http://www.co-ode.org/ontologies/pizza/pizza.owl#NonVegetarianPizza",
+      "http://www.co-ode.org/ontologies/pizza/pizza.owl#RealItalianPizza"
+    ],
+    "http://www.co-ode.org/ontologies/pizza/pizza.owl#NonVegetarianPizza": [
+      "http://www.co-ode.org/ontologies/pizza/pizza.owl#Pizza"
+    ],
+    "http://www.co-ode.org/ontologies/pizza/pizza.owl#NutTopping": [
+      "http://www.co-ode.org/ontologies/pizza/pizza.owl#VegetarianTopping"
+    ],
+    "http://www.co-ode.org/ontologies/pizza/pizza.owl#Parmense": [
+      "http://www.co-ode.org/ontologies/pizza/pizza.owl#CheeseyPizza",
+      "http://www.co-ode.org/ontologies/pizza/pizza.owl#InterestingPizza",
+      "http://www.co-ode.org/ontologies/pizza/pizza.owl#MeatyPizza"
+    ],
+    "http://www.co-ode.org/ontologies/pizza/pizza.owl#PolloAdAstra": [
+      "http://www.co-ode.org/ontologies/pizza/pizza.owl#CheeseyPizza",
+      "http://www.co-ode.org/ontologies/pizza/pizza.owl#InterestingPizza",
+      "http://www.co-ode.org/ontologies/pizza/pizza.owl#MeatyPizza",
+      "http://www.co-ode.org/ontologies/pizza/pizza.owl#SpicyPizza"
+    ],
+    "http://www.co-ode.org/ontologies/pizza/pizza.owl#PrinceCarlo": [
+      "http://www.co-ode.org/ontologies/pizza/pizza.owl#CheeseyPizza",
+      "http://www.co-ode.org/ontologies/pizza/pizza.owl#InterestingPizza",
+      "http://www.co-ode.org/ontologies/pizza/pizza.owl#VegetarianPizzaEquivalent1"
+    ],
+    "http://www.co-ode.org/ontologies/pizza/pizza.owl#QuattroFormaggi": [
+      "http://www.co-ode.org/ontologies/pizza/pizza.owl#CheeseyPizza",
+      "http://www.co-ode.org/ontologies/pizza/pizza.owl#VegetarianPizzaEquivalent1"
+    ],
+    "http://www.co-ode.org/ontologies/pizza/pizza.owl#RealItalianPizza": [
+      "http://www.co-ode.org/ontologies/pizza/pizza.owl#ThinAndCrispyPizza"
+    ],
+    "http://www.co-ode.org/ontologies/pizza/pizza.owl#Rosa": [
+      "http://www.co-ode.org/ontologies/pizza/pizza.owl#CheeseyPizza",
+      "http://www.co-ode.org/ontologies/pizza/pizza.owl#InterestingPizza",
+      "http://www.co-ode.org/ontologies/pizza/pizza.owl#VegetarianPizzaEquivalent1"
+    ],
+    "http://www.co-ode.org/ontologies/pizza/pizza.owl#SauceTopping": [
+      "http://www.co-ode.org/ontologies/pizza/pizza.owl#VegetarianTopping"
+    ],
+    "http://www.co-ode.org/ontologies/pizza/pizza.owl#Siciliana": [
+      "http://www.co-ode.org/ontologies/pizza/pizza.owl#CheeseyPizza",
+      "http://www.co-ode.org/ontologies/pizza/pizza.owl#InterestingPizza",
+      "http://www.co-ode.org/ontologies/pizza/pizza.owl#MeatyPizza"
+    ],
+    "http://www.co-ode.org/ontologies/pizza/pizza.owl#SloppyGiuseppe": [
+      "http://www.co-ode.org/ontologies/pizza/pizza.owl#CheeseyPizza",
+      "http://www.co-ode.org/ontologies/pizza/pizza.owl#InterestingPizza",
+      "http://www.co-ode.org/ontologies/pizza/pizza.owl#MeatyPizza",
+      "http://www.co-ode.org/ontologies/pizza/pizza.owl#SpicyPizza"
+    ],
+    "http://www.co-ode.org/ontologies/pizza/pizza.owl#Soho": [
+      "http://www.co-ode.org/ontologies/pizza/pizza.owl#CheeseyPizza",
+      "http://www.co-ode.org/ontologies/pizza/pizza.owl#InterestingPizza",
+      "http://www.co-ode.org/ontologies/pizza/pizza.owl#VegetarianPizzaEquivalent1"
+    ],
+    "http://www.co-ode.org/ontologies/pizza/pizza.owl#SpicyPizza": [
+      "http://www.co-ode.org/ontologies/pizza/pizza.owl#Pizza"
+    ],
+    "http://www.co-ode.org/ontologies/pizza/pizza.owl#SpicyPizzaEquivalent": [
+      "http://www.co-ode.org/ontologies/pizza/pizza.owl#Pizza"
+    ],
+    "http://www.co-ode.org/ontologies/pizza/pizza.owl#SpicyTopping": [
+      "http://www.co-ode.org/ontologies/pizza/pizza.owl#PizzaTopping"
+    ],
+    "http://www.co-ode.org/ontologies/pizza/pizza.owl#ThinAndCrispyPizza": [
+      "http://www.co-ode.org/ontologies/pizza/pizza.owl#Pizza"
+    ],
+    "http://www.co-ode.org/ontologies/pizza/pizza.owl#TobascoPepperSauce": [
+      "http://www.co-ode.org/ontologies/pizza/pizza.owl#SpicyTopping"
+    ],
+    "http://www.co-ode.org/ontologies/pizza/pizza.owl#UnclosedPizza": [
+      "http://www.co-ode.org/ontologies/pizza/pizza.owl#CheeseyPizza"
+    ],
+    "http://www.co-ode.org/ontologies/pizza/pizza.owl#VegetableTopping": [
+      "http://www.co-ode.org/ontologies/pizza/pizza.owl#VegetarianTopping"
+    ],
+    "http://www.co-ode.org/ontologies/pizza/pizza.owl#VegetarianPizza": [
+      "http://www.co-ode.org/ontologies/pizza/pizza.owl#Pizza"
+    ],
+    "http://www.co-ode.org/ontologies/pizza/pizza.owl#VegetarianPizzaEquivalent1": [
+      "http://www.co-ode.org/ontologies/pizza/pizza.owl#VegetarianPizza"
+    ],
+    "http://www.co-ode.org/ontologies/pizza/pizza.owl#VegetarianPizzaEquivalent2": [
+      "http://www.co-ode.org/ontologies/pizza/pizza.owl#VegetarianPizza"
+    ],
+    "http://www.co-ode.org/ontologies/pizza/pizza.owl#VegetarianTopping": [
+      "http://www.co-ode.org/ontologies/pizza/pizza.owl#PizzaTopping"
+    ],
+    "http://www.co-ode.org/ontologies/pizza/pizza.owl#Veneziana": [
+      "http://www.co-ode.org/ontologies/pizza/pizza.owl#CheeseyPizza",
+      "http://www.co-ode.org/ontologies/pizza/pizza.owl#InterestingPizza",
+      "http://www.co-ode.org/ontologies/pizza/pizza.owl#RealItalianPizza",
+      "http://www.co-ode.org/ontologies/pizza/pizza.owl#VegetarianPizzaEquivalent1"
+    ]
+  },
+  "inferred_types": {
+    "https://example.org/ai-pizza-assistant#recipe_chefs_special": [
+      "http://www.co-ode.org/ontologies/pizza/pizza.owl#CheeseyPizza",
+      "http://www.co-ode.org/ontologies/pizza/pizza.owl#InterestingPizza"
+    ],
+    "https://example.org/ai-pizza-assistant#recipe_frutti_di_mare": [
+      "http://www.co-ode.org/ontologies/pizza/pizza.owl#CheeseyPizza",
+      "http://www.co-ode.org/ontologies/pizza/pizza.owl#InterestingPizza",
+      "http://www.co-ode.org/ontologies/pizza/pizza.owl#NonVegetarianPizza"
+    ],
+    "https://example.org/ai-pizza-assistant#recipe_funghi": [
+      "http://www.co-ode.org/ontologies/pizza/pizza.owl#CheeseyPizza",
+      "http://www.co-ode.org/ontologies/pizza/pizza.owl#InterestingPizza",
+      "http://www.co-ode.org/ontologies/pizza/pizza.owl#VegetarianPizza",
+      "http://www.co-ode.org/ontologies/pizza/pizza.owl#VegetarianPizzaEquivalent1",
+      "http://www.co-ode.org/ontologies/pizza/pizza.owl#VegetarianPizzaEquivalent2"
+    ],
+    "https://example.org/ai-pizza-assistant#recipe_giardiniera": [
+      "http://www.co-ode.org/ontologies/pizza/pizza.owl#CheeseyPizza",
+      "http://www.co-ode.org/ontologies/pizza/pizza.owl#InterestingPizza",
+      "http://www.co-ode.org/ontologies/pizza/pizza.owl#VegetarianPizza",
+      "http://www.co-ode.org/ontologies/pizza/pizza.owl#VegetarianPizzaEquivalent1",
+      "http://www.co-ode.org/ontologies/pizza/pizza.owl#VegetarianPizzaEquivalent2"
+    ],
+    "https://example.org/ai-pizza-assistant#recipe_house": [
+      "http://www.co-ode.org/ontologies/pizza/pizza.owl#CheeseyPizza"
+    ],
+    "https://example.org/ai-pizza-assistant#recipe_margherita": [
+      "http://www.co-ode.org/ontologies/pizza/pizza.owl#CheeseyPizza",
+      "http://www.co-ode.org/ontologies/pizza/pizza.owl#InterestingPizza",
+      "http://www.co-ode.org/ontologies/pizza/pizza.owl#VegetarianPizza",
+      "http://www.co-ode.org/ontologies/pizza/pizza.owl#VegetarianPizzaEquivalent1",
+      "http://www.co-ode.org/ontologies/pizza/pizza.owl#VegetarianPizzaEquivalent2"
+    ],
+    "https://example.org/ai-pizza-assistant#recipe_olive_onion": [
+      "http://www.co-ode.org/ontologies/pizza/pizza.owl#CheeseyPizza",
+      "http://www.co-ode.org/ontologies/pizza/pizza.owl#InterestingPizza",
+      "http://www.co-ode.org/ontologies/pizza/pizza.owl#VegetarianPizza",
+      "http://www.co-ode.org/ontologies/pizza/pizza.owl#VegetarianPizzaEquivalent1",
+      "http://www.co-ode.org/ontologies/pizza/pizza.owl#VegetarianPizzaEquivalent2"
+    ],
+    "https://example.org/ai-pizza-assistant#recipe_pepperoni": [
+      "http://www.co-ode.org/ontologies/pizza/pizza.owl#CheeseyPizza",
+      "http://www.co-ode.org/ontologies/pizza/pizza.owl#InterestingPizza",
+      "http://www.co-ode.org/ontologies/pizza/pizza.owl#MeatyPizza",
+      "http://www.co-ode.org/ontologies/pizza/pizza.owl#NonVegetarianPizza"
+    ],
+    "https://example.org/ai-pizza-assistant#recipe_prosciutto": [
+      "http://www.co-ode.org/ontologies/pizza/pizza.owl#CheeseyPizza",
+      "http://www.co-ode.org/ontologies/pizza/pizza.owl#InterestingPizza",
+      "http://www.co-ode.org/ontologies/pizza/pizza.owl#MeatyPizza",
+      "http://www.co-ode.org/ontologies/pizza/pizza.owl#NonVegetarianPizza"
+    ],
+    "https://example.org/ai-pizza-assistant#recipe_quattro_formaggi": [
+      "http://www.co-ode.org/ontologies/pizza/pizza.owl#CheeseyPizza",
+      "http://www.co-ode.org/ontologies/pizza/pizza.owl#InterestingPizza",
+      "http://www.co-ode.org/ontologies/pizza/pizza.owl#VegetarianPizza",
+      "http://www.co-ode.org/ontologies/pizza/pizza.owl#VegetarianPizzaEquivalent1",
+      "http://www.co-ode.org/ontologies/pizza/pizza.owl#VegetarianPizzaEquivalent2"
+    ],
+    "https://example.org/ai-pizza-assistant#recipe_vegetarian_special": [
+      "http://www.co-ode.org/ontologies/pizza/pizza.owl#CheeseyPizza",
+      "http://www.co-ode.org/ontologies/pizza/pizza.owl#InterestingPizza",
+      "http://www.co-ode.org/ontologies/pizza/pizza.owl#VegetarianPizza",
+      "http://www.co-ode.org/ontologies/pizza/pizza.owl#VegetarianPizzaEquivalent1",
+      "http://www.co-ode.org/ontologies/pizza/pizza.owl#VegetarianPizzaEquivalent2"
+    ],
+    "https://example.org/ai-pizza-assistant#recipe_zaatar": [
+      "http://www.co-ode.org/ontologies/pizza/pizza.owl#CheeseyPizza",
+      "http://www.co-ode.org/ontologies/pizza/pizza.owl#InterestingPizza"
+    ]
+  },
+  "reasoner": "HermiT (owlready2)",
+  "source": "HermiT via owlready2",
+  "unsatisfiable_classes": [
+    "http://www.co-ode.org/ontologies/pizza/pizza.owl#CheeseyVegetableTopping",
+    "http://www.co-ode.org/ontologies/pizza/pizza.owl#IceCream"
+  ]
+}

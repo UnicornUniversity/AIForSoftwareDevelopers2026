@@ -1,0 +1,32 @@
+# Per-asset prompt overrides. Optional. The generator falls back to the
+# auto-generated prompt (compact style brief + category framing) when no entry
+# is present.
+#
+# Shape:
+#   <category>:
+#     <ID>:
+#       prompt: "Full custom prompt text. Overrides the auto prompt entirely."
+#       # OR
+#       extra:  "Appended to the auto prompt as additional guidance."
+#       # For palette swaps:
+#       base:   "<ID or stem of a base sprite in the same category>"
+#       edit_extra: "Guidance for the palette-swap edit (falls back to extra)."
+#
+# IDs must match the ID column in art/*.md verbatim — enemies keep their spaces
+# ("FIRST BANDIT"), items/spells/backdrops/ui are lowercase+underscores.
+
+enemies:
+  TROLL:
+    extra: "Hulking, mossy green skin, oversized club. Mountain cave setting."
+
+  "SECOND BANDIT":
+    base: "FIRST BANDIT"
+    extra: "Palette swap: charcoal-black hood, dark green tunic, brass buckles."
+
+backdrops:
+  forest-path-day:
+    prompt: |
+      A dappled forest path at midday, ancient oaks and birches on both sides,
+      shafts of golden sunlight filtering through dense green canopy, a worn
+      dirt trail curving into the middle distance. First-person perspective,
+      no characters, no text, painterly classic fantasy illustration.

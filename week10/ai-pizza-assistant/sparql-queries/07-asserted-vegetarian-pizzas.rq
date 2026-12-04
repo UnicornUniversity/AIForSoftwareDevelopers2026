@@ -1,0 +1,23 @@
+# Which named pizzas are ASSERTED to be VegetarianPizza?
+#
+# Expected: 0 rows. This is the open-world lesson, not a bug.
+#
+# VegetarianPizza is defined by negation ("Pizza and not (hasTopping some
+# MeatTopping) and not (hasTopping some FishTopping)"), and no named pizza
+# lists all of its toppings. Margherita, for example, only asserts that it has
+# some mozzarella and some tomato; nothing says those are the only toppings, so
+# a reasoner cannot exclude a hidden meat topping.
+#
+# Use DL Query with HermiT running to see what is *entailed*, if anything. To
+# see the application's closed recipe lists, run the preset "Inferred
+# vegetarian pizzas" inside the app - it queries the merged graph, which
+# includes the catalog and the committed HermiT output.
+
+PREFIX pizza: <http://www.co-ode.org/ontologies/pizza/pizza.owl#>
+PREFIX rdfs:  <http://www.w3.org/2000/01/rdf-schema#>
+
+SELECT ?pizza ?label WHERE {
+  ?pizza rdfs:subClassOf pizza:VegetarianPizza ;
+         rdfs:label ?label .
+}
+ORDER BY ?label

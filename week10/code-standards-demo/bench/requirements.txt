@@ -1,0 +1,5 @@
+# Optional static-analysis tools for bench/score.py.
+# The harness reports "not installed" if these are missing.
+pytest>=8
+ruff>=0.6
+mypy>=1.11

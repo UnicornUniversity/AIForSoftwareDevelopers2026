@@ -1,0 +1,23 @@
+# Which named pizzas require a meat topping?
+#
+# The ontology does not list "pizza has meat" as a flat fact. It defines each
+# named pizza with an owl:Restriction ("hasTopping some MeatTopping subclass").
+# This query follows the restriction and the class hierarchy together.
+#
+# Expected: 9 rows, matching the equivalent DL Query
+#   Pizza and hasTopping some MeatTopping
+# run with HermiT enabled in Protégé.
+
+PREFIX pizza: <http://www.co-ode.org/ontologies/pizza/pizza.owl#>
+PREFIX owl:   <http://www.w3.org/2002/07/owl#>
+PREFIX rdfs:  <http://www.w3.org/2000/01/rdf-schema#>
+
+SELECT DISTINCT ?pizza ?topping WHERE {
+  ?pizza rdfs:subClassOf pizza:NamedPizza ;
+         rdfs:subClassOf ?restriction .
+  ?restriction a owl:Restriction ;
+               owl:onProperty pizza:hasTopping ;
+               owl:someValuesFrom ?topping .
+  ?topping rdfs:subClassOf* pizza:MeatTopping .
+}
+ORDER BY ?pizza

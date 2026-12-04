@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<title>Black Tower - Scene Graph</title>
+<link rel="stylesheet" href="styles.css" />
+<script src="echarts.min.js"></script>
+</head>
+<body>
+<header>
+  <h1>Black Tower &mdash; Scene Graph</h1>
+  <div class="legend">
+    <span class="chip" style="background:#1f6feb">Scene</span>
+    <span class="chip" style="background:#2ecc71">Victory</span>
+    <span class="chip" style="background:#000">Game Over</span>
+  </div>
+</header>
+<div id="chart"></div>
+<div id="modal" class="modal hidden">
+  <div class="modal-content">
+    <button id="close-modal" aria-label="Close">&times;</button>
+    <h2 id="modal-title"></h2>
+    <pre id="modal-text"></pre>
+  </div>
+</div>
+<script src="graph-data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

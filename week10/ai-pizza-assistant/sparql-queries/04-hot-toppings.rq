@@ -1,0 +1,25 @@
+# Which toppings are hot?
+#
+# Spiciness is attached to topping classes through hasSpiciness restrictions,
+# not to pizzas. The answer explains why "AmericanHot" is hot: it has a topping
+# that is hot.
+#
+# Expected: 5 rows - Cajun spice, Hot green pepper, Hot spiced beef, Jalapeno
+# pepper, Tobasco pepper sauce.
+
+PREFIX pizza: <http://www.co-ode.org/ontologies/pizza/pizza.owl#>
+PREFIX owl:   <http://www.w3.org/2002/07/owl#>
+PREFIX rdfs:  <http://www.w3.org/2000/01/rdf-schema#>
+
+SELECT ?topping ?label WHERE {
+  ?topping rdfs:subClassOf* pizza:PizzaTopping ;
+           rdfs:subClassOf ?restriction .
+  ?restriction a owl:Restriction ;
+               owl:onProperty pizza:hasSpiciness ;
+               owl:someValuesFrom pizza:Hot .
+  OPTIONAL {
+    ?topping rdfs:label ?label .
+    FILTER (LANG(?label) = "en")
+  }
+}
+ORDER BY ?topping

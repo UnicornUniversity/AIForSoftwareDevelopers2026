@@ -1,0 +1,16 @@
+# Comic Factory runtime dependencies.
+# Python 3.11+; developed on Python 3.13 (Windows 11).
+langgraph>=1.2,<2
+langgraph-checkpoint-sqlite>=3.1,<4
+openai>=1.109,<2
+pydantic>=2.14,<3
+pillow>=12,<13
+numpy>=2,<3
+pyyaml>=6,<7
+python-dotenv>=1.2,<2
+pypdf>=6,<7
+python-docx>=1.2,<2
+streamlit>=1.49,<2
+
+# Test suite (offline; no API key needed).
+pytest>=9,<10

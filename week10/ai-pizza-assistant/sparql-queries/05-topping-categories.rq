@@ -1,0 +1,23 @@
+# What are the eight topping categories?
+#
+# These are the direct subclasses of PizzaTopping. They are pairwise disjoint,
+# which is the fact that lets a reasoner prove negatives such as "mozzarella is
+# not meat".
+#
+# Expected: 8 rows (Cheese, Fruit, HerbSpice, Meat, Nut, Sauce, Fish
+# [labelled "Seafood"], Vegetable).
+
+PREFIX pizza: <http://www.co-ode.org/ontologies/pizza/pizza.owl#>
+PREFIX rdfs:  <http://www.w3.org/2000/01/rdf-schema#>
+
+SELECT ?category ?label WHERE {
+  ?category rdfs:subClassOf pizza:PizzaTopping ;
+            rdfs:label ?label .
+  FILTER (LANG(?label) = "en")
+  FILTER NOT EXISTS {
+    ?category rdfs:subClassOf ?middle .
+    FILTER (?middle != pizza:PizzaTopping)
+    ?middle rdfs:subClassOf pizza:PizzaTopping .
+  }
+}
+ORDER BY ?label

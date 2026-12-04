@@ -1,0 +1,83 @@
+# Per-asset prompt overrides for the Black Tower art generator.
+#
+# Keys are the raw IDs from art/*.md, verbatim — for enemies that means spaces,
+# e.g. "FIRST BANDIT" (not FIRST_BANDIT).
+#
+# Supported keys per asset:
+#   prompt:      full custom prompt; replaces the auto prompt entirely
+#   extra:       appended as additional guidance to the auto prompt
+#   edit_extra:  same, but for palette-swap edits (falls back to extra)
+#   base:        raw ID (or filename stem) of another sprite in the same
+#                category. The asset is produced with images.edit against that
+#                base, which keeps families visually consistent.
+
+enemies:
+  "FIRST WOODCUTTER":
+    extra: "A rugged human woodcutter: broad shoulders, weathered bearded face, wool tunic, leather apron, felling axe."
+
+  "SECOND WOODCUTTER":
+    base: "FIRST WOODCUTTER"
+    extra: "Palette swap: darker hair and beard, deep forest-green tunic, rust-red sash, lighter axe handle. Otherwise identical."
+
+  "FIRST BANDIT":
+    extra: "A human bandit: hooded leather armour, sword, weathered scarred face, travel-worn boots."
+
+  "SECOND BANDIT":
+    base: "FIRST BANDIT"
+    extra: "Palette swap: charcoal-black hood, dark green tunic, brass buckles. Otherwise identical."
+
+  # Non-humanoid enemies: describe the creature so the model does not fall back
+  # to a human warrior with a sword.
+  "SHE-BEAR":
+    extra: "A huge brown she-bear rearing on her hind legs, snarling, thick fur, natural animal anatomy, no clothing, no weapon."
+  "LION":
+    extra: "A large male lion with a full dark mane, prowling low, natural animal anatomy, no clothing, no weapon."
+  "HYENA":
+    extra: "A spotted hyena with a sloping back and bared teeth, natural animal anatomy, no clothing, no weapon."
+  "MONKEY":
+    extra: "A snarling monkey with long arms and a long tail, crouched, natural animal anatomy, no weapon."
+  "FIRST BAT":
+    extra: "A giant bat with spread leathery wings, pointed ears and fangs, natural animal anatomy, no humanoid body, no weapon."
+  "SECOND BAT":
+    extra: "A giant bat with spread leathery wings, pointed ears and fangs, natural animal anatomy, no humanoid body, no weapon."
+  "THIRD BAT":
+    extra: "A giant bat with spread leathery wings, pointed ears and fangs, natural animal anatomy, no humanoid body, no weapon."
+  "GIANT SPIDER":
+    extra: "A giant black widow spider with eight long legs, a bulbous abdomen and many eyes, natural animal anatomy, no humanoid features, no weapon."
+  "SPIDER":
+    extra: "A large hairy hunting spider with eight legs, natural animal anatomy, no humanoid features, no weapon."
+  "DRAGON":
+    extra: "A dragon: a large four-legged reptilian dragon with scaled hide, spread wings, long neck, horned head and clawed feet, no humanoid body, no weapon."
+  "WEREWOLF":
+    extra: "A werewolf: a hulking wolf-headed beast covered in matted fur, hunched on two legs, clawed hands, no armour, no weapon."
+  "HARPY":
+    extra: "A harpy: a bird-woman with feathered wings, taloned bird legs and a ragged tunic, no weapon."
+  "FEMALE VAMPIRE":
+    extra: "A pale female vampire in a tattered black gown, long dark hair, elongated fangs, clawed hands, no weapon."
+  "GHOST":
+    extra: "A translucent ghost: a pale spectral figure in a tattered shroud, floating, faint blue-white glow, hollow eyes, no weapon."
+  "SPIRIT OF THE DEAD":
+    extra: "A spectral undead spirit rising from mist, translucent grey-green, tattered burial shroud, outstretched clawed hands, no weapon."
+
+ui:
+  frame-main:
+    prompt: |
+      A square ornamental 9-slice border frame for a fantasy gamebook scene
+      view: carved dark wood with dull brass corner fittings and knotwork along
+      the edges, completely empty center, shown straight-on, isolated on a flat
+      solid pure white background (#FFFFFF), no characters, no text, no scenery.
+
+  frame-portrait:
+    prompt: |
+      A square ornamental border frame for a small character portrait: carved
+      dark wood with brass corner plates, completely empty center, shown
+      straight-on, isolated on a flat solid pure white background (#FFFFFF),
+      no characters, no text, no scenery.
+
+  textbox-scroll:
+    prompt: |
+      A wide horizontal panel for a game's story text: warm tan aged parchment
+      paper with rolled wooden edges at the top and bottom, a large empty
+      writing area in the middle, shown straight-on, isolated on a flat solid
+      pure white background (#FFFFFF), no text, no letters, no characters,
+      no scenery.

@@ -1,0 +1,2729 @@
+{
+  "1": {
+    "backdrop": "forest-path-day",
+    "overlays": []
+  },
+  "2": {
+    "backdrop": "forest-path-day",
+    "overlays": []
+  },
+  "3": {
+    "backdrop": "forest-path-day",
+    "overlays": []
+  },
+  "4": {
+    "backdrop": "river-shore",
+    "overlays": []
+  },
+  "5": {
+    "backdrop": "river-shore",
+    "overlays": []
+  },
+  "6": {
+    "backdrop": "forest-path-day",
+    "overlays": [
+      "sprite:FIRST WOODCUTTER",
+      "sprite:SECOND WOODCUTTER"
+    ]
+  },
+  "7": {
+    "backdrop": "castle-exterior",
+    "overlays": []
+  },
+  "8": {
+    "backdrop": "river-shore",
+    "overlays": []
+  },
+  "9": {
+    "backdrop": "river-shore",
+    "overlays": []
+  },
+  "10": {
+    "backdrop": "castle-corridor",
+    "overlays": []
+  },
+  "11": {
+    "backdrop": "forest-path-day",
+    "overlays": []
+  },
+  "12": {
+    "backdrop": "river-shore",
+    "overlays": []
+  },
+  "13": {
+    "backdrop": "forest-path-day",
+    "overlays": []
+  },
+  "14": {
+    "backdrop": "forest-path-day",
+    "overlays": []
+  },
+  "15": {
+    "backdrop": "village",
+    "overlays": []
+  },
+  "16": {
+    "backdrop": "castle-chamber",
+    "overlays": [
+      "sprite:FIRST BAT",
+      "sprite:SECOND BAT",
+      "sprite:THIRD BAT"
+    ]
+  },
+  "17": {
+    "backdrop": "forest-path-day",
+    "overlays": []
+  },
+  "18": {
+    "backdrop": "forest-path-day",
+    "overlays": []
+  },
+  "19": {
+    "backdrop": "village",
+    "overlays": []
+  },
+  "20": {
+    "backdrop": "forest-night",
+    "overlays": []
+  },
+  "21": {
+    "backdrop": "forest-path-day",
+    "overlays": []
+  },
+  "22": {
+    "backdrop": "castle-throne",
+    "overlays": []
+  },
+  "23": {
+    "backdrop": "forest-path-day",
+    "overlays": []
+  },
+  "24": {
+    "backdrop": "river-shore",
+    "overlays": []
+  },
+  "25": {
+    "backdrop": "castle-chamber",
+    "overlays": []
+  },
+  "26": {
+    "backdrop": "castle-exterior",
+    "overlays": []
+  },
+  "27": {
+    "backdrop": "forest-path-day",
+    "overlays": []
+  },
+  "28": {
+    "backdrop": "village",
+    "overlays": []
+  },
+  "29": {
+    "backdrop": "village",
+    "overlays": []
+  },
+  "30": {
+    "backdrop": "castle-corridor",
+    "overlays": []
+  },
+  "31": {
+    "backdrop": "castle-exterior",
+    "overlays": []
+  },
+  "32": {
+    "backdrop": "castle-corridor",
+    "overlays": []
+  },
+  "33": {
+    "backdrop": "forest-path-day",
+    "overlays": [
+      "sprite:ORC",
+      "sprite:GOBLIN"
+    ]
+  },
+  "34": {
+    "backdrop": "castle-exterior",
+    "overlays": []
+  },
+  "35": {
+    "backdrop": "forest-night",
+    "overlays": []
+  },
+  "36": {
+    "backdrop": "castle-exterior",
+    "overlays": []
+  },
+  "37": {
+    "backdrop": "forest-clearing",
+    "overlays": [
+      "sprite:DRAGON"
+    ]
+  },
+  "38": {
+    "backdrop": "forest-path-day",
+    "overlays": []
+  },
+  "39": {
+    "backdrop": "castle-chamber",
+    "overlays": []
+  },
+  "40": {
+    "backdrop": "river-shore",
+    "overlays": [
+      "sprite:FIRST GOBLIN",
+      "sprite:SECOND GOBLIN"
+    ]
+  },
+  "41": {
+    "backdrop": "forest-clearing",
+    "overlays": [
+      "sprite:DRAGON"
+    ]
+  },
+  "42": {
+    "backdrop": "forest-path-day",
+    "overlays": []
+  },
+  "43": {
+    "backdrop": "castle-chamber",
+    "overlays": []
+  },
+  "44": {
+    "backdrop": "forest-path-day",
+    "overlays": []
+  },
+  "45": {
+    "backdrop": "castle-chamber",
+    "overlays": []
+  },
+  "46": {
+    "backdrop": "forest-path-day",
+    "overlays": []
+  },
+  "47": {
+    "backdrop": "forest-path-day",
+    "overlays": []
+  },
+  "48": {
+    "backdrop": "castle-exterior",
+    "overlays": []
+  },
+  "49": {
+    "backdrop": "forest-path-day",
+    "overlays": []
+  },
+  "50": {
+    "backdrop": "village",
+    "overlays": []
+  },
+  "51": {
+    "backdrop": "forest-path-day",
+    "overlays": []
+  },
+  "52": {
+    "backdrop": "castle-chamber",
+    "overlays": []
+  },
+  "53": {
+    "backdrop": "castle-chamber",
+    "overlays": []
+  },
+  "54": {
+    "backdrop": "forest-path-day",
+    "overlays": []
+  },
+  "55": {
+    "backdrop": "forest-path-day",
+    "overlays": []
+  },
+  "56": {
+    "backdrop": "castle-chamber",
+    "overlays": []
+  },
+  "57": {
+    "backdrop": "forest-path-day",
+    "overlays": []
+  },
+  "58": {
+    "backdrop": "castle-chamber",
+    "overlays": []
+  },
+  "59": {
+    "backdrop": "forest-path-day",
+    "overlays": []
+  },
+  "60": {
+    "backdrop": "forest-path-day",
+    "overlays": []
+  },
+  "61": {
+    "backdrop": "castle-corridor",
+    "overlays": []
+  },
+  "62": {
+    "backdrop": "forest-dense",
+    "overlays": []
+  },
+  "63": {
+    "backdrop": "castle-exterior",
+    "overlays": []
+  },
+  "64": {
+    "backdrop": "forest-path-day",
+    "overlays": []
+  },
+  "65": {
+    "backdrop": "castle-chamber",
+    "overlays": [
+      "sprite:CHIEF OF THE GUARD"
+    ]
+  },
+  "66": {
+    "backdrop": "forest-clearing",
+    "overlays": []
+  },
+  "67": {
+    "backdrop": "village",
+    "overlays": []
+  },
+  "68": {
+    "backdrop": "special",
+    "overlays": []
+  },
+  "69": {
+    "backdrop": "river-shore",
+    "overlays": []
+  },
+  "70": {
+    "backdrop": "castle-exterior",
+    "overlays": []
+  },
+  "71": {
+    "backdrop": "special",
+    "overlays": []
+  },
+  "72": {
+    "backdrop": "forest-night",
+    "overlays": []
+  },
+  "73": {
+    "backdrop": "castle-exterior",
+    "overlays": []
+  },
+  "74": {
+    "backdrop": "castle-exterior",
+    "overlays": []
+  },
+  "75": {
+    "backdrop": "castle-chamber",
+    "overlays": []
+  },
+  "76": {
+    "backdrop": "village",
+    "overlays": []
+  },
+  "77": {
+    "backdrop": "forest-path-day",
+    "overlays": []
+  },
+  "78": {
+    "backdrop": "castle-chamber",
+    "overlays": []
+  },
+  "79": {
+    "backdrop": "castle-corridor",
+    "overlays": []
+  },
+  "80": {
+    "backdrop": "castle-corridor",
+    "overlays": []
+  },
+  "81": {
+    "backdrop": "forest-path-day",
+    "overlays": []
+  },
+  "82": {
+    "backdrop": "forest-path-day",
+    "overlays": []
+  },
+  "83": {
+    "backdrop": "special",
+    "overlays": []
+  },
+  "84": {
+    "backdrop": "castle-throne",
+    "overlays": []
+  },
+  "85": {
+    "backdrop": "castle-chamber",
+    "overlays": []
+  },
+  "86": {
+    "backdrop": "forest-path-day",
+    "overlays": []
+  },
+  "87": {
+    "backdrop": "castle-exterior",
+    "overlays": []
+  },
+  "88": {
+    "backdrop": "river-shore",
+    "overlays": []
+  },
+  "89": {
+    "backdrop": "forest-path-day",
+    "overlays": []
+  },
+  "90": {
+    "backdrop": "castle-chamber",
+    "overlays": []
+  },
+  "91": {
+    "backdrop": "village",
+    "overlays": []
+  },
+  "92": {
+    "backdrop": "castle-chamber",
+    "overlays": []
+  },
+  "93": {
+    "backdrop": "special",
+    "overlays": [
+      "sprite:FEMALE VAMPIRE"
+    ]
+  },
+  "94": {
+    "backdrop": "castle-exterior",
+    "overlays": []
+  },
+  "95": {
+    "backdrop": "castle-exterior",
+    "overlays": []
+  },
+  "96": {
+    "backdrop": "castle-corridor",
+    "overlays": []
+  },
+  "97": {
+    "backdrop": "forest-path-day",
+    "overlays": []
+  },
+  "98": {
+    "backdrop": "forest-path-day",
+    "overlays": []
+  },
+  "99": {
+    "backdrop": "swamp",
+    "overlays": []
+  },
+  "100": {
+    "backdrop": "castle-exterior",
+    "overlays": []
+  },
+  "101": {
+    "backdrop": "village",
+    "overlays": []
+  },
+  "102": {
+    "backdrop": "river-shore",
+    "overlays": [
+      "sprite:GOBLIN"
+    ]
+  },
+  "103": {
+    "backdrop": "castle-throne",
+    "overlays": []
+  },
+  "104": {
+    "backdrop": "forest-path-day",
+    "overlays": []
+  },
+  "105": {
+    "backdrop": "castle-exterior",
+    "overlays": []
+  },
+  "106": {
+    "backdrop": "forest-path-day",
+    "overlays": []
+  },
+  "107": {
+    "backdrop": "village",
+    "overlays": []
+  },
+  "108": {
+    "backdrop": "forest-path-day",
+    "overlays": []
+  },
+  "109": {
+    "backdrop": "forest-path-day",
+    "overlays": []
+  },
+  "110": {
+    "backdrop": "forest-path-day",
+    "overlays": []
+  },
+  "111": {
+    "backdrop": "castle-chamber",
+    "overlays": []
+  },
+  "112": {
+    "backdrop": "castle-exterior",
+    "overlays": [
+      "sprite:GREEN KNIGHT"
+    ]
+  },
+  "113": {
+    "backdrop": "castle-chamber",
+    "overlays": []
+  },
+  "114": {
+    "backdrop": "castle-chamber",
+    "overlays": []
+  },
+  "115": {
+    "backdrop": "river-shore",
+    "overlays": []
+  },
+  "116": {
+    "backdrop": "castle-exterior",
+    "overlays": []
+  },
+  "117": {
+    "backdrop": "forest-path-day",
+    "overlays": []
+  },
+  "118": {
+    "backdrop": "river-shore",
+    "overlays": []
+  },
+  "119": {
+    "backdrop": "forest-clearing",
+    "overlays": []
+  },
+  "120": {
+    "backdrop": "castle-chamber",
+    "overlays": []
+  },
+  "121": {
+    "backdrop": "forest-path-day",
+    "overlays": []
+  },
+  "122": {
+    "backdrop": "castle-exterior",
+    "overlays": []
+  },
+  "123": {
+    "backdrop": "forest-path-day",
+    "overlays": [
+      "sprite:FIRST BANDIT",
+      "sprite:SECOND BANDIT",
+      "sprite:THIRD BANDIT"
+    ]
+  },
+  "124": {
+    "backdrop": "forest-path-day",
+    "overlays": []
+  },
+  "125": {
+    "backdrop": "castle-chamber",
+    "overlays": []
+  },
+  "126": {
+    "backdrop": "castle-exterior",
+    "overlays": []
+  },
+  "127": {
+    "backdrop": "forest-path-day",
+    "overlays": []
+  },
+  "128": {
+    "backdrop": "castle-corridor",
+    "overlays": []
+  },
+  "129": {
+    "backdrop": "village",
+    "overlays": []
+  },
+  "130": {
+    "backdrop": "castle-corridor",
+    "overlays": []
+  },
+  "131": {
+    "backdrop": "forest-path-day",
+    "overlays": []
+  },
+  "132": {
+    "backdrop": "forest-path-day",
+    "overlays": []
+  },
+  "133": {
+    "backdrop": "castle-corridor",
+    "overlays": []
+  },
+  "134": {
+    "backdrop": "forest-clearing",
+    "overlays": []
+  },
+  "135": {
+    "backdrop": "special",
+    "overlays": []
+  },
+  "136": {
+    "backdrop": "village",
+    "overlays": []
+  },
+  "137": {
+    "backdrop": "castle-chamber",
+    "overlays": []
+  },
+  "138": {
+    "backdrop": "castle-chamber",
+    "overlays": []
+  },
+  "139": {
+    "backdrop": "castle-exterior",
+    "overlays": []
+  },
+  "140": {
+    "backdrop": "castle-corridor",
+    "overlays": []
+  },
+  "141": {
+    "backdrop": "river-shore",
+    "overlays": []
+  },
+  "142": {
+    "backdrop": "castle-chamber",
+    "overlays": []
+  },
+  "143": {
+    "backdrop": "forest-path-day",
+    "overlays": []
+  },
+  "144": {
+    "backdrop": "castle-chamber",
+    "overlays": []
+  },
+  "145": {
+    "backdrop": "forest-path-day",
+    "overlays": []
+  },
+  "146": {
+    "backdrop": "castle-exterior",
+    "overlays": []
+  },
+  "147": {
+    "backdrop": "castle-corridor",
+    "overlays": []
+  },
+  "148": {
+    "backdrop": "castle-exterior",
+    "overlays": []
+  },
+  "149": {
+    "backdrop": "village",
+    "overlays": []
+  },
+  "150": {
+    "backdrop": "castle-corridor",
+    "overlays": []
+  },
+  "151": {
+    "backdrop": "forest-path-day",
+    "overlays": []
+  },
+  "152": {
+    "backdrop": "castle-corridor",
+    "overlays": []
+  },
+  "153": {
+    "backdrop": "castle-chamber",
+    "overlays": []
+  },
+  "154": {
+    "backdrop": "forest-path-day",
+    "overlays": []
+  },
+  "155": {
+    "backdrop": "special",
+    "overlays": []
+  },
+  "156": {
+    "backdrop": "forest-dense",
+    "overlays": []
+  },
+  "157": {
+    "backdrop": "castle-chamber",
+    "overlays": []
+  },
+  "158": {
+    "backdrop": "castle-chamber",
+    "overlays": []
+  },
+  "159": {
+    "backdrop": "forest-clearing",
+    "overlays": []
+  },
+  "160": {
+    "backdrop": "castle-corridor",
+    "overlays": []
+  },
+  "161": {
+    "backdrop": "village",
+    "overlays": []
+  },
+  "162": {
+    "backdrop": "castle-corridor",
+    "overlays": []
+  },
+  "163": {
+    "backdrop": "castle-exterior",
+    "overlays": []
+  },
+  "164": {
+    "backdrop": "river-shore",
+    "overlays": []
+  },
+  "165": {
+    "backdrop": "castle-throne",
+    "overlays": []
+  },
+  "166": {
+    "backdrop": "castle-corridor",
+    "overlays": []
+  },
+  "167": {
+    "backdrop": "forest-dense",
+    "overlays": []
+  },
+  "168": {
+    "backdrop": "castle-corridor",
+    "overlays": []
+  },
+  "169": {
+    "backdrop": "castle-throne",
+    "overlays": []
+  },
+  "170": {
+    "backdrop": "castle-chamber",
+    "overlays": []
+  },
+  "171": {
+    "backdrop": "special",
+    "overlays": []
+  },
+  "172": {
+    "backdrop": "forest-clearing",
+    "overlays": []
+  },
+  "173": {
+    "backdrop": "village",
+    "overlays": []
+  },
+  "174": {
+    "backdrop": "castle-exterior",
+    "overlays": []
+  },
+  "175": {
+    "backdrop": "forest-path-day",
+    "overlays": []
+  },
+  "176": {
+    "backdrop": "forest-path-day",
+    "overlays": []
+  },
+  "177": {
+    "backdrop": "swamp",
+    "overlays": []
+  },
+  "178": {
+    "backdrop": "forest-path-day",
+    "overlays": []
+  },
+  "179": {
+    "backdrop": "forest-path-day",
+    "overlays": []
+  },
+  "180": {
+    "backdrop": "special",
+    "overlays": []
+  },
+  "181": {
+    "backdrop": "forest-clearing",
+    "overlays": []
+  },
+  "182": {
+    "backdrop": "castle-chamber",
+    "overlays": []
+  },
+  "183": {
+    "backdrop": "castle-exterior",
+    "overlays": [
+      "sprite:FIRST GREEN KNIGHT",
+      "sprite:SECOND GREEN KNIGHT"
+    ]
+  },
+  "184": {
+    "backdrop": "castle-exterior",
+    "overlays": []
+  },
+  "185": {
+    "backdrop": "village",
+    "overlays": []
+  },
+  "186": {
+    "backdrop": "forest-path-day",
+    "overlays": []
+  },
+  "187": {
+    "backdrop": "forest-path-day",
+    "overlays": []
+  },
+  "188": {
+    "backdrop": "forest-path-day",
+    "overlays": []
+  },
+  "189": {
+    "backdrop": "forest-path-day",
+    "overlays": []
+  },
+  "190": {
+    "backdrop": "castle-exterior",
+    "overlays": []
+  },
+  "191": {
+    "backdrop": "castle-corridor",
+    "overlays": []
+  },
+  "192": {
+    "backdrop": "river-shore",
+    "overlays": [
+      "sprite:GOBLIN"
+    ]
+  },
+  "193": {
+    "backdrop": "castle-corridor",
+    "overlays": []
+  },
+  "194": {
+    "backdrop": "castle-chamber",
+    "overlays": []
+  },
+  "195": {
+    "backdrop": "castle-exterior",
+    "overlays": []
+  },
+  "196": {
+    "backdrop": "castle-throne",
+    "overlays": []
+  },
+  "197": {
+    "backdrop": "forest-path-day",
+    "overlays": []
+  },
+  "198": {
+    "backdrop": "castle-chamber",
+    "overlays": []
+  },
+  "199": {
+    "backdrop": "forest-path-day",
+    "overlays": []
+  },
+  "200": {
+    "backdrop": "castle-corridor",
+    "overlays": []
+  },
+  "201": {
+    "backdrop": "river-shore",
+    "overlays": []
+  },
+  "202": {
+    "backdrop": "forest-path-day",
+    "overlays": []
+  },
+  "203": {
+    "backdrop": "castle-corridor",
+    "overlays": []
+  },
+  "204": {
+    "backdrop": "forest-night",
+    "overlays": []
+  },
+  "205": {
+    "backdrop": "village",
+    "overlays": []
+  },
+  "206": {
+    "backdrop": "castle-chamber",
+    "overlays": []
+  },
+  "207": {
+    "backdrop": "castle-corridor",
+    "overlays": []
+  },
+  "208": {
+    "backdrop": "castle-chamber",
+    "overlays": []
+  },
+  "209": {
+    "backdrop": "village",
+    "overlays": []
+  },
+  "210": {
+    "backdrop": "forest-path-day",
+    "overlays": []
+  },
+  "211": {
+    "backdrop": "river-shore",
+    "overlays": []
+  },
+  "212": {
+    "backdrop": "river-shore",
+    "overlays": []
+  },
+  "213": {
+    "backdrop": "forest-path-day",
+    "overlays": []
+  },
+  "214": {
+    "backdrop": "forest-path-day",
+    "overlays": []
+  },
+  "215": {
+    "backdrop": "forest-path-day",
+    "overlays": [
+      "sprite:MONKEY"
+    ]
+  },
+  "216": {
+    "backdrop": "river-shore",
+    "overlays": []
+  },
+  "217": {
+    "backdrop": "forest-path-day",
+    "overlays": []
+  },
+  "218": {
+    "backdrop": "castle-exterior",
+    "overlays": []
+  },
+  "219": {
+    "backdrop": "castle-chamber",
+    "overlays": []
+  },
+  "220": {
+    "backdrop": "special",
+    "overlays": []
+  },
+  "221": {
+    "backdrop": "forest-path-day",
+    "overlays": []
+  },
+  "222": {
+    "backdrop": "river-shore",
+    "overlays": []
+  },
+  "223": {
+    "backdrop": "village",
+    "overlays": []
+  },
+  "224": {
+    "backdrop": "castle-chamber",
+    "overlays": []
+  },
+  "225": {
+    "backdrop": "castle-chamber",
+    "overlays": []
+  },
+  "226": {
+    "backdrop": "castle-corridor",
+    "overlays": []
+  },
+  "227": {
+    "backdrop": "special",
+    "overlays": []
+  },
+  "228": {
+    "backdrop": "river-shore",
+    "overlays": []
+  },
+  "229": {
+    "backdrop": "castle-chamber",
+    "overlays": []
+  },
+  "230": {
+    "backdrop": "castle-corridor",
+    "overlays": []
+  },
+  "231": {
+    "backdrop": "forest-path-day",
+    "overlays": []
+  },
+  "232": {
+    "backdrop": "castle-exterior",
+    "overlays": []
+  },
+  "233": {
+    "backdrop": "special",
+    "overlays": []
+  },
+  "234": {
+    "backdrop": "forest-path-day",
+    "overlays": []
+  },
+  "235": {
+    "backdrop": "forest-path-day",
+    "overlays": []
+  },
+  "236": {
+    "backdrop": "river-shore",
+    "overlays": []
+  },
+  "237": {
+    "backdrop": "forest-path-day",
+    "overlays": []
+  },
+  "238": {
+    "backdrop": "forest-path-day",
+    "overlays": []
+  },
+  "239": {
+    "backdrop": "forest-path-day",
+    "overlays": []
+  },
+  "240": {
+    "backdrop": "forest-path-day",
+    "overlays": []
+  },
+  "241": {
+    "backdrop": "castle-chamber",
+    "overlays": []
+  },
+  "242": {
+    "backdrop": "forest-path-day",
+    "overlays": []
+  },
+  "243": {
+    "backdrop": "special",
+    "overlays": [
+      "sprite:GHOST"
+    ]
+  },
+  "244": {
+    "backdrop": "castle-chamber",
+    "overlays": []
+  },
+  "245": {
+    "backdrop": "castle-exterior",
+    "overlays": []
+  },
+  "246": {
+    "backdrop": "castle-chamber",
+    "overlays": []
+  },
+  "247": {
+    "backdrop": "special",
+    "overlays": [
+      "sprite:SPIRIT OF THE DEAD"
+    ]
+  },
+  "248": {
+    "backdrop": "castle-chamber",
+    "overlays": []
+  },
+  "249": {
+    "backdrop": "castle-chamber",
+    "overlays": []
+  },
+  "250": {
+    "backdrop": "forest-path-day",
+    "overlays": []
+  },
+  "251": {
+    "backdrop": "castle-corridor",
+    "overlays": []
+  },
+  "252": {
+    "backdrop": "castle-chamber",
+    "overlays": []
+  },
+  "253": {
+    "backdrop": "castle-chamber",
+    "overlays": []
+  },
+  "254": {
+    "backdrop": "river-shore",
+    "overlays": []
+  },
+  "255": {
+    "backdrop": "castle-chamber",
+    "overlays": []
+  },
+  "256": {
+    "backdrop": "forest-clearing",
+    "overlays": []
+  },
+  "257": {
+    "backdrop": "castle-exterior",
+    "overlays": [
+      "sprite:LION"
+    ]
+  },
+  "258": {
+    "backdrop": "castle-throne",
+    "overlays": []
+  },
+  "259": {
+    "backdrop": "castle-exterior",
+    "overlays": []
+  },
+  "260": {
+    "backdrop": "castle-exterior",
+    "overlays": []
+  },
+  "261": {
+    "backdrop": "forest-clearing",
+    "overlays": []
+  },
+  "262": {
+    "backdrop": "castle-exterior",
+    "overlays": []
+  },
+  "263": {
+    "backdrop": "castle-corridor",
+    "overlays": []
+  },
+  "264": {
+    "backdrop": "forest-path-day",
+    "overlays": [
+      "sprite:HYENA"
+    ]
+  },
+  "265": {
+    "backdrop": "castle-corridor",
+    "overlays": []
+  },
+  "266": {
+    "backdrop": "castle-corridor",
+    "overlays": []
+  },
+  "267": {
+    "backdrop": "castle-corridor",
+    "overlays": []
+  },
+  "268": {
+    "backdrop": "castle-chamber",
+    "overlays": []
+  },
+  "269": {
+    "backdrop": "castle-corridor",
+    "overlays": []
+  },
+  "270": {
+    "backdrop": "castle-chamber",
+    "overlays": []
+  },
+  "271": {
+    "backdrop": "castle-exterior",
+    "overlays": []
+  },
+  "272": {
+    "backdrop": "castle-chamber",
+    "overlays": []
+  },
+  "273": {
+    "backdrop": "castle-exterior",
+    "overlays": []
+  },
+  "274": {
+    "backdrop": "castle-chamber",
+    "overlays": []
+  },
+  "275": {
+    "backdrop": "castle-corridor",
+    "overlays": []
+  },
+  "276": {
+    "backdrop": "castle-corridor",
+    "overlays": []
+  },
+  "277": {
+    "backdrop": "castle-chamber",
+    "overlays": []
+  },
+  "278": {
+    "backdrop": "castle-chamber",
+    "overlays": []
+  },
+  "279": {
+    "backdrop": "castle-corridor",
+    "overlays": []
+  },
+  "280": {
+    "backdrop": "special",
+    "overlays": []
+  },
+  "281": {
+    "backdrop": "special",
+    "overlays": []
+  },
+  "282": {
+    "backdrop": "castle-corridor",
+    "overlays": []
+  },
+  "283": {
+    "backdrop": "castle-corridor",
+    "overlays": []
+  },
+  "284": {
+    "backdrop": "castle-exterior",
+    "overlays": []
+  },
+  "285": {
+    "backdrop": "castle-chamber",
+    "overlays": []
+  },
+  "286": {
+    "backdrop": "forest-path-day",
+    "overlays": []
+  },
+  "287": {
+    "backdrop": "special",
+    "overlays": []
+  },
+  "288": {
+    "backdrop": "special",
+    "overlays": []
+  },
+  "289": {
+    "backdrop": "forest-path-day",
+    "overlays": []
+  },
+  "290": {
+    "backdrop": "river-shore",
+    "overlays": [
+      "sprite:GOBLIN"
+    ]
+  },
+  "291": {
+    "backdrop": "forest-path-day",
+    "overlays": []
+  },
+  "292": {
+    "backdrop": "forest-path-day",
+    "overlays": []
+  },
+  "293": {
+    "backdrop": "special",
+    "overlays": []
+  },
+  "294": {
+    "backdrop": "forest-path-day",
+    "overlays": []
+  },
+  "295": {
+    "backdrop": "castle-exterior",
+    "overlays": []
+  },
+  "296": {
+    "backdrop": "forest-path-day",
+    "overlays": []
+  },
+  "297": {
+    "backdrop": "castle-chamber",
+    "overlays": []
+  },
+  "298": {
+    "backdrop": "castle-exterior",
+    "overlays": []
+  },
+  "299": {
+    "backdrop": "castle-corridor",
+    "overlays": []
+  },
+  "300": {
+    "backdrop": "castle-chamber",
+    "overlays": []
+  },
+  "301": {
+    "backdrop": "castle-corridor",
+    "overlays": []
+  },
+  "302": {
+    "backdrop": "forest-path-day",
+    "overlays": []
+  },
+  "303": {
+    "backdrop": "forest-path-day",
+    "overlays": []
+  },
+  "304": {
+    "backdrop": "forest-path-day",
+    "overlays": []
+  },
+  "305": {
+    "backdrop": "forest-path-day",
+    "overlays": []
+  },
+  "306": {
+    "backdrop": "forest-path-day",
+    "overlays": []
+  },
+  "307": {
+    "backdrop": "village",
+    "overlays": []
+  },
+  "308": {
+    "backdrop": "river-shore",
+    "overlays": []
+  },
+  "309": {
+    "backdrop": "castle-exterior",
+    "overlays": [
+      "sprite:GREEN KNIGHT"
+    ]
+  },
+  "310": {
+    "backdrop": "swamp",
+    "overlays": []
+  },
+  "311": {
+    "backdrop": "special",
+    "overlays": []
+  },
+  "312": {
+    "backdrop": "river-shore",
+    "overlays": []
+  },
+  "313": {
+    "backdrop": "river-shore",
+    "overlays": []
+  },
+  "314": {
+    "backdrop": "castle-exterior",
+    "overlays": []
+  },
+  "315": {
+    "backdrop": "castle-chamber",
+    "overlays": []
+  },
+  "316": {
+    "backdrop": "forest-clearing",
+    "overlays": [
+      "sprite:DRAGON"
+    ]
+  },
+  "317": {
+    "backdrop": "forest-path-day",
+    "overlays": []
+  },
+  "318": {
+    "backdrop": "special",
+    "overlays": []
+  },
+  "319": {
+    "backdrop": "castle-exterior",
+    "overlays": []
+  },
+  "320": {
+    "backdrop": "castle-corridor",
+    "overlays": []
+  },
+  "321": {
+    "backdrop": "special",
+    "overlays": []
+  },
+  "322": {
+    "backdrop": "castle-corridor",
+    "overlays": []
+  },
+  "323": {
+    "backdrop": "castle-chamber",
+    "overlays": []
+  },
+  "324": {
+    "backdrop": "castle-exterior",
+    "overlays": []
+  },
+  "325": {
+    "backdrop": "castle-chamber",
+    "overlays": []
+  },
+  "326": {
+    "backdrop": "village",
+    "overlays": [
+      "sprite:WATERMAN"
+    ]
+  },
+  "327": {
+    "backdrop": "forest-clearing",
+    "overlays": []
+  },
+  "328": {
+    "backdrop": "castle-chamber",
+    "overlays": [
+      "sprite:FIRST ORC",
+      "sprite:SECOND ORC"
+    ]
+  },
+  "329": {
+    "backdrop": "forest-path-day",
+    "overlays": []
+  },
+  "330": {
+    "backdrop": "forest-path-day",
+    "overlays": []
+  },
+  "331": {
+    "backdrop": "castle-chamber",
+    "overlays": []
+  },
+  "332": {
+    "backdrop": "forest-path-day",
+    "overlays": []
+  },
+  "333": {
+    "backdrop": "village",
+    "overlays": []
+  },
+  "334": {
+    "backdrop": "forest-path-day",
+    "overlays": []
+  },
+  "335": {
+    "backdrop": "forest-path-day",
+    "overlays": []
+  },
+  "336": {
+    "backdrop": "forest-path-day",
+    "overlays": []
+  },
+  "337": {
+    "backdrop": "castle-chamber",
+    "overlays": []
+  },
+  "338": {
+    "backdrop": "forest-path-day",
+    "overlays": []
+  },
+  "339": {
+    "backdrop": "forest-path-day",
+    "overlays": []
+  },
+  "340": {
+    "backdrop": "forest-night",
+    "overlays": []
+  },
+  "341": {
+    "backdrop": "castle-exterior",
+    "overlays": []
+  },
+  "342": {
+    "backdrop": "forest-night",
+    "overlays": []
+  },
+  "343": {
+    "backdrop": "castle-chamber",
+    "overlays": []
+  },
+  "344": {
+    "backdrop": "forest-clearing",
+    "overlays": []
+  },
+  "345": {
+    "backdrop": "castle-chamber",
+    "overlays": []
+  },
+  "346": {
+    "backdrop": "castle-chamber",
+    "overlays": []
+  },
+  "347": {
+    "backdrop": "castle-exterior",
+    "overlays": []
+  },
+  "348": {
+    "backdrop": "castle-corridor",
+    "overlays": []
+  },
+  "349": {
+    "backdrop": "forest-path-day",
+    "overlays": []
+  },
+  "350": {
+    "backdrop": "castle-chamber",
+    "overlays": []
+  },
+  "351": {
+    "backdrop": "village",
+    "overlays": []
+  },
+  "352": {
+    "backdrop": "castle-corridor",
+    "overlays": []
+  },
+  "353": {
+    "backdrop": "forest-path-day",
+    "overlays": []
+  },
+  "354": {
+    "backdrop": "forest-path-day",
+    "overlays": []
+  },
+  "355": {
+    "backdrop": "castle-corridor",
+    "overlays": []
+  },
+  "356": {
+    "backdrop": "castle-chamber",
+    "overlays": [
+      "sprite:TROLL"
+    ]
+  },
+  "357": {
+    "backdrop": "forest-clearing",
+    "overlays": []
+  },
+  "358": {
+    "backdrop": "forest-path-day",
+    "overlays": []
+  },
+  "359": {
+    "backdrop": "river-shore",
+    "overlays": []
+  },
+  "360": {
+    "backdrop": "forest-path-day",
+    "overlays": []
+  },
+  "361": {
+    "backdrop": "castle-chamber",
+    "overlays": []
+  },
+  "362": {
+    "backdrop": "castle-corridor",
+    "overlays": []
+  },
+  "363": {
+    "backdrop": "village",
+    "overlays": []
+  },
+  "364": {
+    "backdrop": "castle-chamber",
+    "overlays": []
+  },
+  "365": {
+    "backdrop": "castle-corridor",
+    "overlays": []
+  },
+  "366": {
+    "backdrop": "river-shore",
+    "overlays": []
+  },
+  "367": {
+    "backdrop": "forest-dense",
+    "overlays": []
+  },
+  "368": {
+    "backdrop": "castle-corridor",
+    "overlays": []
+  },
+  "369": {
+    "backdrop": "castle-chamber",
+    "overlays": []
+  },
+  "370": {
+    "backdrop": "special",
+    "overlays": []
+  },
+  "371": {
+    "backdrop": "castle-corridor",
+    "overlays": []
+  },
+  "372": {
+    "backdrop": "forest-night",
+    "overlays": []
+  },
+  "373": {
+    "backdrop": "village",
+    "overlays": []
+  },
+  "374": {
+    "backdrop": "forest-path-day",
+    "overlays": [
+      "sprite:FIRST MAN",
+      "sprite:SECOND MAN"
+    ]
+  },
+  "375": {
+    "backdrop": "river-shore",
+    "overlays": []
+  },
+  "376": {
+    "backdrop": "village",
+    "overlays": []
+  },
+  "377": {
+    "backdrop": "forest-path-day",
+    "overlays": []
+  },
+  "378": {
+    "backdrop": "forest-path-day",
+    "overlays": []
+  },
+  "379": {
+    "backdrop": "castle-corridor",
+    "overlays": []
+  },
+  "380": {
+    "backdrop": "castle-throne",
+    "overlays": []
+  },
+  "381": {
+    "backdrop": "special",
+    "overlays": []
+  },
+  "382": {
+    "backdrop": "castle-chamber",
+    "overlays": []
+  },
+  "383": {
+    "backdrop": "forest-path-day",
+    "overlays": []
+  },
+  "384": {
+    "backdrop": "castle-throne",
+    "overlays": []
+  },
+  "385": {
+    "backdrop": "castle-corridor",
+    "overlays": []
+  },
+  "386": {
+    "backdrop": "river-shore",
+    "overlays": []
+  },
+  "387": {
+    "backdrop": "forest-path-day",
+    "overlays": []
+  },
+  "388": {
+    "backdrop": "castle-throne",
+    "overlays": []
+  },
+  "389": {
+    "backdrop": "castle-chamber",
+    "overlays": []
+  },
+  "390": {
+    "backdrop": "swamp",
+    "overlays": []
+  },
+  "391": {
+    "backdrop": "castle-corridor",
+    "overlays": []
+  },
+  "392": {
+    "backdrop": "castle-corridor",
+    "overlays": []
+  },
+  "393": {
+    "backdrop": "castle-chamber",
+    "overlays": []
+  },
+  "394": {
+    "backdrop": "castle-chamber",
+    "overlays": []
+  },
+  "395": {
+    "backdrop": "castle-corridor",
+    "overlays": []
+  },
+  "396": {
+    "backdrop": "castle-exterior",
+    "overlays": []
+  },
+  "397": {
+    "backdrop": "castle-chamber",
+    "overlays": []
+  },
+  "398": {
+    "backdrop": "castle-chamber",
+    "overlays": []
+  },
+  "399": {
+    "backdrop": "castle-chamber",
+    "overlays": []
+  },
+  "400": {
+    "backdrop": "castle-chamber",
+    "overlays": []
+  },
+  "401": {
+    "backdrop": "forest-path-day",
+    "overlays": []
+  },
+  "402": {
+    "backdrop": "special",
+    "overlays": []
+  },
+  "403": {
+    "backdrop": "forest-path-day",
+    "overlays": []
+  },
+  "404": {
+    "backdrop": "castle-exterior",
+    "overlays": []
+  },
+  "405": {
+    "backdrop": "castle-corridor",
+    "overlays": []
+  },
+  "406": {
+    "backdrop": "forest-path-day",
+    "overlays": []
+  },
+  "407": {
+    "backdrop": "forest-path-day",
+    "overlays": []
+  },
+  "408": {
+    "backdrop": "forest-path-day",
+    "overlays": []
+  },
+  "409": {
+    "backdrop": "castle-chamber",
+    "overlays": []
+  },
+  "410": {
+    "backdrop": "cave-interior",
+    "overlays": []
+  },
+  "411": {
+    "backdrop": "castle-chamber",
+    "overlays": []
+  },
+  "412": {
+    "backdrop": "forest-clearing",
+    "overlays": []
+  },
+  "413": {
+    "backdrop": "river-shore",
+    "overlays": []
+  },
+  "414": {
+    "backdrop": "castle-exterior",
+    "overlays": []
+  },
+  "415": {
+    "backdrop": "forest-path-day",
+    "overlays": []
+  },
+  "416": {
+    "backdrop": "castle-exterior",
+    "overlays": []
+  },
+  "417": {
+    "backdrop": "special",
+    "overlays": []
+  },
+  "418": {
+    "backdrop": "village",
+    "overlays": []
+  },
+  "419": {
+    "backdrop": "forest-path-day",
+    "overlays": []
+  },
+  "420": {
+    "backdrop": "castle-chamber",
+    "overlays": []
+  },
+  "421": {
+    "backdrop": "forest-path-day",
+    "overlays": []
+  },
+  "422": {
+    "backdrop": "castle-corridor",
+    "overlays": []
+  },
+  "423": {
+    "backdrop": "river-shore",
+    "overlays": []
+  },
+  "424": {
+    "backdrop": "river-shore",
+    "overlays": []
+  },
+  "425": {
+    "backdrop": "river-shore",
+    "overlays": []
+  },
+  "426": {
+    "backdrop": "forest-path-day",
+    "overlays": []
+  },
+  "427": {
+    "backdrop": "castle-chamber",
+    "overlays": []
+  },
+  "428": {
+    "backdrop": "castle-exterior",
+    "overlays": []
+  },
+  "429": {
+    "backdrop": "cave-interior",
+    "overlays": []
+  },
+  "430": {
+    "backdrop": "forest-path-day",
+    "overlays": []
+  },
+  "431": {
+    "backdrop": "forest-path-day",
+    "overlays": []
+  },
+  "432": {
+    "backdrop": "forest-path-day",
+    "overlays": []
+  },
+  "433": {
+    "backdrop": "castle-chamber",
+    "overlays": []
+  },
+  "434": {
+    "backdrop": "castle-corridor",
+    "overlays": []
+  },
+  "435": {
+    "backdrop": "castle-corridor",
+    "overlays": []
+  },
+  "436": {
+    "backdrop": "castle-exterior",
+    "overlays": []
+  },
+  "437": {
+    "backdrop": "river-shore",
+    "overlays": []
+  },
+  "438": {
+    "backdrop": "forest-path-day",
+    "overlays": []
+  },
+  "439": {
+    "backdrop": "castle-exterior",
+    "overlays": []
+  },
+  "440": {
+    "backdrop": "castle-corridor",
+    "overlays": []
+  },
+  "441": {
+    "backdrop": "forest-dense",
+    "overlays": []
+  },
+  "442": {
+    "backdrop": "forest-clearing",
+    "overlays": []
+  },
+  "443": {
+    "backdrop": "village",
+    "overlays": []
+  },
+  "444": {
+    "backdrop": "castle-corridor",
+    "overlays": []
+  },
+  "445": {
+    "backdrop": "forest-path-day",
+    "overlays": []
+  },
+  "446": {
+    "backdrop": "castle-chamber",
+    "overlays": []
+  },
+  "447": {
+    "backdrop": "forest-clearing",
+    "overlays": []
+  },
+  "448": {
+    "backdrop": "village",
+    "overlays": []
+  },
+  "449": {
+    "backdrop": "castle-exterior",
+    "overlays": []
+  },
+  "450": {
+    "backdrop": "forest-path-day",
+    "overlays": []
+  },
+  "451": {
+    "backdrop": "castle-chamber",
+    "overlays": []
+  },
+  "452": {
+    "backdrop": "castle-chamber",
+    "overlays": []
+  },
+  "453": {
+    "backdrop": "forest-path-day",
+    "overlays": []
+  },
+  "454": {
+    "backdrop": "forest-clearing",
+    "overlays": []
+  },
+  "455": {
+    "backdrop": "castle-chamber",
+    "overlays": []
+  },
+  "456": {
+    "backdrop": "forest-path-day",
+    "overlays": []
+  },
+  "457": {
+    "backdrop": "forest-dense",
+    "overlays": []
+  },
+  "458": {
+    "backdrop": "castle-chamber",
+    "overlays": []
+  },
+  "459": {
+    "backdrop": "castle-chamber",
+    "overlays": []
+  },
+  "460": {
+    "backdrop": "castle-chamber",
+    "overlays": []
+  },
+  "461": {
+    "backdrop": "forest-path-day",
+    "overlays": []
+  },
+  "462": {
+    "backdrop": "forest-path-day",
+    "overlays": []
+  },
+  "463": {
+    "backdrop": "castle-exterior",
+    "overlays": []
+  },
+  "464": {
+    "backdrop": "castle-exterior",
+    "overlays": []
+  },
+  "465": {
+    "backdrop": "castle-corridor",
+    "overlays": []
+  },
+  "466": {
+    "backdrop": "castle-corridor",
+    "overlays": []
+  },
+  "467": {
+    "backdrop": "castle-chamber",
+    "overlays": []
+  },
+  "468": {
+    "backdrop": "castle-corridor",
+    "overlays": []
+  },
+  "469": {
+    "backdrop": "castle-exterior",
+    "overlays": []
+  },
+  "470": {
+    "backdrop": "special",
+    "overlays": []
+  },
+  "471": {
+    "backdrop": "castle-chamber",
+    "overlays": []
+  },
+  "472": {
+    "backdrop": "castle-corridor",
+    "overlays": []
+  },
+  "473": {
+    "backdrop": "castle-exterior",
+    "overlays": []
+  },
+  "474": {
+    "backdrop": "castle-throne",
+    "overlays": []
+  },
+  "475": {
+    "backdrop": "castle-exterior",
+    "overlays": []
+  },
+  "476": {
+    "backdrop": "forest-clearing",
+    "overlays": []
+  },
+  "477": {
+    "backdrop": "village",
+    "overlays": []
+  },
+  "478": {
+    "backdrop": "castle-corridor",
+    "overlays": []
+  },
+  "479": {
+    "backdrop": "castle-corridor",
+    "overlays": []
+  },
+  "480": {
+    "backdrop": "castle-chamber",
+    "overlays": []
+  },
+  "481": {
+    "backdrop": "forest-path-day",
+    "overlays": []
+  },
+  "482": {
+    "backdrop": "castle-corridor",
+    "overlays": []
+  },
+  "483": {
+    "backdrop": "castle-throne",
+    "overlays": [
+      "sprite:BARLAD DERT"
+    ]
+  },
+  "484": {
+    "backdrop": "castle-chamber",
+    "overlays": []
+  },
+  "485": {
+    "backdrop": "castle-chamber",
+    "overlays": []
+  },
+  "486": {
+    "backdrop": "village",
+    "overlays": []
+  },
+  "487": {
+    "backdrop": "castle-exterior",
+    "overlays": [
+      "sprite:FIRST ORC",
+      "sprite:SECOND ORC",
+      "sprite:THIRD ORC"
+    ]
+  },
+  "488": {
+    "backdrop": "forest-clearing",
+    "overlays": []
+  },
+  "489": {
+    "backdrop": "castle-corridor",
+    "overlays": []
+  },
+  "490": {
+    "backdrop": "forest-path-day",
+    "overlays": []
+  },
+  "491": {
+    "backdrop": "castle-chamber",
+    "overlays": []
+  },
+  "492": {
+    "backdrop": "forest-path-day",
+    "overlays": []
+  },
+  "493": {
+    "backdrop": "castle-throne",
+    "overlays": []
+  },
+  "494": {
+    "backdrop": "castle-chamber",
+    "overlays": []
+  },
+  "495": {
+    "backdrop": "castle-corridor",
+    "overlays": []
+  },
+  "496": {
+    "backdrop": "special",
+    "overlays": []
+  },
+  "497": {
+    "backdrop": "special",
+    "overlays": []
+  },
+  "498": {
+    "backdrop": "castle-chamber",
+    "overlays": []
+  },
+  "499": {
+    "backdrop": "forest-path-day",
+    "overlays": [
+      "sprite:ORC"
+    ]
+  },
+  "500": {
+    "backdrop": "village",
+    "overlays": []
+  },
+  "501": {
+    "backdrop": "castle-corridor",
+    "overlays": []
+  },
+  "502": {
+    "backdrop": "castle-corridor",
+    "overlays": []
+  },
+  "503": {
+    "backdrop": "forest-path-day",
+    "overlays": []
+  },
+  "504": {
+    "backdrop": "village",
+    "overlays": []
+  },
+  "505": {
+    "backdrop": "castle-chamber",
+    "overlays": []
+  },
+  "506": {
+    "backdrop": "forest-path-day",
+    "overlays": []
+  },
+  "507": {
+    "backdrop": "castle-corridor",
+    "overlays": []
+  },
+  "508": {
+    "backdrop": "river-shore",
+    "overlays": []
+  },
+  "509": {
+    "backdrop": "forest-clearing",
+    "overlays": []
+  },
+  "510": {
+    "backdrop": "forest-path-day",
+    "overlays": []
+  },
+  "511": {
+    "backdrop": "castle-corridor",
+    "overlays": []
+  },
+  "512": {
+    "backdrop": "castle-chamber",
+    "overlays": []
+  },
+  "513": {
+    "backdrop": "forest-clearing",
+    "overlays": []
+  },
+  "514": {
+    "backdrop": "castle-corridor",
+    "overlays": []
+  },
+  "515": {
+    "backdrop": "forest-path-day",
+    "overlays": []
+  },
+  "516": {
+    "backdrop": "forest-clearing",
+    "overlays": []
+  },
+  "517": {
+    "backdrop": "river-shore",
+    "overlays": []
+  },
+  "518": {
+    "backdrop": "village",
+    "overlays": [
+      "sprite:MERCHANT"
+    ]
+  },
+  "519": {
+    "backdrop": "castle-chamber",
+    "overlays": []
+  },
+  "520": {
+    "backdrop": "forest-path-day",
+    "overlays": []
+  },
+  "521": {
+    "backdrop": "special",
+    "overlays": []
+  },
+  "522": {
+    "backdrop": "castle-chamber",
+    "overlays": []
+  },
+  "523": {
+    "backdrop": "castle-chamber",
+    "overlays": []
+  },
+  "524": {
+    "backdrop": "forest-path-day",
+    "overlays": []
+  },
+  "525": {
+    "backdrop": "forest-path-day",
+    "overlays": []
+  },
+  "526": {
+    "backdrop": "village",
+    "overlays": []
+  },
+  "527": {
+    "backdrop": "village",
+    "overlays": []
+  },
+  "528": {
+    "backdrop": "forest-path-day",
+    "overlays": [
+      "sprite:WEREWOLF"
+    ]
+  },
+  "529": {
+    "backdrop": "forest-path-day",
+    "overlays": [
+      "sprite:SHE-BEAR"
+    ]
+  },
+  "530": {
+    "backdrop": "forest-path-day",
+    "overlays": []
+  },
+  "531": {
+    "backdrop": "forest-path-day",
+    "overlays": []
+  },
+  "532": {
+    "backdrop": "castle-chamber",
+    "overlays": [
+      "sprite:FIRST GOBLIN",
+      "sprite:SECOND GOBLIN"
+    ]
+  },
+  "533": {
+    "backdrop": "castle-exterior",
+    "overlays": []
+  },
+  "534": {
+    "backdrop": "forest-path-day",
+    "overlays": []
+  },
+  "535": {
+    "backdrop": "castle-exterior",
+    "overlays": []
+  },
+  "536": {
+    "backdrop": "castle-corridor",
+    "overlays": []
+  },
+  "537": {
+    "backdrop": "castle-corridor",
+    "overlays": []
+  },
+  "538": {
+    "backdrop": "special",
+    "overlays": []
+  },
+  "539": {
+    "backdrop": "village",
+    "overlays": [
+      "sprite:GOBLIN",
+      "sprite:SECOND GOBLIN"
+    ]
+  },
+  "540": {
+    "backdrop": "special",
+    "overlays": []
+  },
+  "541": {
+    "backdrop": "castle-chamber",
+    "overlays": []
+  },
+  "542": {
+    "backdrop": "castle-chamber",
+    "overlays": []
+  },
+  "543": {
+    "backdrop": "castle-corridor",
+    "overlays": [
+      "sprite:THE GREEN KNIGHT"
+    ]
+  },
+  "544": {
+    "backdrop": "castle-corridor",
+    "overlays": []
+  },
+  "545": {
+    "backdrop": "castle-chamber",
+    "overlays": []
+  },
+  "546": {
+    "backdrop": "forest-path-day",
+    "overlays": []
+  },
+  "547": {
+    "backdrop": "special",
+    "overlays": []
+  },
+  "548": {
+    "backdrop": "river-shore",
+    "overlays": []
+  },
+  "549": {
+    "backdrop": "castle-corridor",
+    "overlays": []
+  },
+  "550": {
+    "backdrop": "castle-corridor",
+    "overlays": []
+  },
+  "551": {
+    "backdrop": "castle-chamber",
+    "overlays": []
+  },
+  "552": {
+    "backdrop": "castle-chamber",
+    "overlays": []
+  },
+  "553": {
+    "backdrop": "castle-chamber",
+    "overlays": [
+      "sprite:HARPY"
+    ]
+  },
+  "554": {
+    "backdrop": "special",
+    "overlays": []
+  },
+  "555": {
+    "backdrop": "forest-path-day",
+    "overlays": []
+  },
+  "556": {
+    "backdrop": "castle-chamber",
+    "overlays": []
+  },
+  "557": {
+    "backdrop": "castle-chamber",
+    "overlays": []
+  },
+  "558": {
+    "backdrop": "forest-path-day",
+    "overlays": [
+      "sprite:GIANT SPIDER"
+    ]
+  },
+  "559": {
+    "backdrop": "forest-path-day",
+    "overlays": []
+  },
+  "560": {
+    "backdrop": "castle-throne",
+    "overlays": []
+  },
+  "561": {
+    "backdrop": "river-shore",
+    "overlays": []
+  },
+  "562": {
+    "backdrop": "castle-chamber",
+    "overlays": []
+  },
+  "563": {
+    "backdrop": "forest-path-day",
+    "overlays": [
+      "sprite:WOOD GOBLIN"
+    ]
+  },
+  "564": {
+    "backdrop": "castle-chamber",
+    "overlays": []
+  },
+  "565": {
+    "backdrop": "castle-exterior",
+    "overlays": []
+  },
+  "566": {
+    "backdrop": "castle-chamber",
+    "overlays": []
+  },
+  "567": {
+    "backdrop": "castle-corridor",
+    "overlays": [
+      "sprite:THE GREEN KNIGHT"
+    ]
+  },
+  "568": {
+    "backdrop": "castle-chamber",
+    "overlays": []
+  },
+  "569": {
+    "backdrop": "castle-chamber",
+    "overlays": []
+  },
+  "570": {
+    "backdrop": "village",
+    "overlays": []
+  },
+  "571": {
+    "backdrop": "castle-corridor",
+    "overlays": []
+  },
+  "572": {
+    "backdrop": "special",
+    "overlays": []
+  },
+  "573": {
+    "backdrop": "village",
+    "overlays": []
+  },
+  "574": {
+    "backdrop": "village",
+    "overlays": []
+  },
+  "575": {
+    "backdrop": "castle-corridor",
+    "overlays": []
+  },
+  "576": {
+    "backdrop": "forest-path-day",
+    "overlays": []
+  },
+  "577": {
+    "backdrop": "castle-throne",
+    "overlays": []
+  },
+  "578": {
+    "backdrop": "castle-chamber",
+    "overlays": []
+  },
+  "579": {
+    "backdrop": "forest-path-day",
+    "overlays": []
+  },
+  "580": {
+    "backdrop": "village",
+    "overlays": []
+  },
+  "581": {
+    "backdrop": "river-shore",
+    "overlays": []
+  },
+  "582": {
+    "backdrop": "castle-exterior",
+    "overlays": []
+  },
+  "583": {
+    "backdrop": "castle-corridor",
+    "overlays": []
+  },
+  "584": {
+    "backdrop": "forest-path-day",
+    "overlays": []
+  },
+  "585": {
+    "backdrop": "castle-exterior",
+    "overlays": []
+  },
+  "586": {
+    "backdrop": "forest-path-day",
+    "overlays": []
+  },
+  "587": {
+    "backdrop": "castle-chamber",
+    "overlays": []
+  },
+  "588": {
+    "backdrop": "castle-corridor",
+    "overlays": []
+  },
+  "589": {
+    "backdrop": "castle-corridor",
+    "overlays": []
+  },
+  "590": {
+    "backdrop": "castle-corridor",
+    "overlays": []
+  },
+  "591": {
+    "backdrop": "castle-chamber",
+    "overlays": []
+  },
+  "592": {
+    "backdrop": "castle-chamber",
+    "overlays": []
+  },
+  "593": {
+    "backdrop": "castle-chamber",
+    "overlays": []
+  },
+  "594": {
+    "backdrop": "castle-chamber",
+    "overlays": []
+  },
+  "595": {
+    "backdrop": "castle-chamber",
+    "overlays": []
+  },
+  "596": {
+    "backdrop": "river-shore",
+    "overlays": []
+  },
+  "597": {
+    "backdrop": "castle-chamber",
+    "overlays": []
+  },
+  "598": {
+    "backdrop": "castle-corridor",
+    "overlays": []
+  },
+  "599": {
+    "backdrop": "castle-chamber",
+    "overlays": []
+  },
+  "600": {
+    "backdrop": "castle-exterior",
+    "overlays": []
+  },
+  "601": {
+    "backdrop": "forest-path-day",
+    "overlays": []
+  },
+  "602": {
+    "backdrop": "castle-exterior",
+    "overlays": []
+  },
+  "603": {
+    "backdrop": "castle-corridor",
+    "overlays": []
+  },
+  "604": {
+    "backdrop": "village",
+    "overlays": [
+      "sprite:COOK"
+    ]
+  },
+  "605": {
+    "backdrop": "castle-throne",
+    "overlays": []
+  },
+  "606": {
+    "backdrop": "forest-path-day",
+    "overlays": [
+      "sprite:SPIDER"
+    ]
+  },
+  "607": {
+    "backdrop": "castle-corridor",
+    "overlays": []
+  },
+  "608": {
+    "backdrop": "village",
+    "overlays": []
+  },
+  "609": {
+    "backdrop": "castle-chamber",
+    "overlays": []
+  },
+  "610": {
+    "backdrop": "forest-path-day",
+    "overlays": []
+  },
+  "611": {
+    "backdrop": "castle-corridor",
+    "overlays": []
+  },
+  "612": {
+    "backdrop": "castle-throne",
+    "overlays": []
+  },
+  "613": {
+    "backdrop": "castle-exterior",
+    "overlays": []
+  },
+  "614": {
+    "backdrop": "river-shore",
+    "overlays": []
+  },
+  "615": {
+    "backdrop": "forest-path-day",
+    "overlays": []
+  },
+  "616": {
+    "backdrop": "castle-chamber",
+    "overlays": []
+  },
+  "617": {
+    "backdrop": "forest-path-day",
+    "overlays": []
+  },
+  "618": {
+    "backdrop": "forest-path-day",
+    "overlays": [
+      "sprite:GIANT SPIDER"
+    ]
+  },
+  "619": {
+    "backdrop": "special",
+    "overlays": []
+  },
+  "620": {
+    "backdrop": "river-shore",
+    "overlays": []
+  },
+  "621": {
+    "backdrop": "village",
+    "overlays": []
+  },
+  "622": {
+    "backdrop": "cave-interior",
+    "overlays": []
+  },
+  "623": {
+    "backdrop": "river-shore",
+    "overlays": []
+  },
+  "624": {
+    "backdrop": "castle-exterior",
+    "overlays": []
+  },
+  "625": {
+    "backdrop": "river-shore",
+    "overlays": []
+  },
+  "626": {
+    "backdrop": "forest-path-day",
+    "overlays": []
+  },
+  "627": {
+    "backdrop": "castle-chamber",
+    "overlays": []
+  },
+  "628": {
+    "backdrop": "castle-corridor",
+    "overlays": [
+      "sprite:FIRST KNIGHT",
+      "sprite:SECOND KNIGHT",
+      "sprite:THIRD KNIGHT",
+      "sprite:CAPTAIN OF THE KNIGHTS"
+    ]
+  },
+  "629": {
+    "backdrop": "river-shore",
+    "overlays": []
+  },
+  "630": {
+    "backdrop": "castle-exterior",
+    "overlays": []
+  },
+  "631": {
+    "backdrop": "castle-chamber",
+    "overlays": []
+  },
+  "632": {
+    "backdrop": "special",
+    "overlays": []
+  },
+  "633": {
+    "backdrop": "river-shore",
+    "overlays": []
+  },
+  "634": {
+    "backdrop": "forest-path-day",
+    "overlays": []
+  },
+  "635": {
+    "backdrop": "castle-corridor",
+    "overlays": []
+  },
+  "636": {
+    "backdrop": "forest-path-day",
+    "overlays": []
+  },
+  "637": {
+    "backdrop": "forest-path-day",
+    "overlays": []
+  },
+  "638": {
+    "backdrop": "castle-exterior",
+    "overlays": []
+  },
+  "639": {
+    "backdrop": "special",
+    "overlays": []
+  },
+  "640": {
+    "backdrop": "special",
+    "overlays": []
+  },
+  "641": {
+    "backdrop": "village",
+    "overlays": []
+  },
+  "642": {
+    "backdrop": "forest-night",
+    "overlays": []
+  },
+  "643": {
+    "backdrop": "castle-corridor",
+    "overlays": []
+  },
+  "644": {
+    "backdrop": "castle-throne",
+    "overlays": []
+  },
+  "645": {
+    "backdrop": "castle-chamber",
+    "overlays": []
+  },
+  "646": {
+    "backdrop": "village",
+    "overlays": []
+  },
+  "647": {
+    "backdrop": "forest-path-day",
+    "overlays": [
+      "sprite:FIRST ORC",
+      "sprite:SECOND ORC",
+      "sprite:THIRD ORC"
+    ]
+  },
+  "648": {
+    "backdrop": "forest-path-day",
+    "overlays": []
+  },
+  "649": {
+    "backdrop": "castle-chamber",
+    "overlays": []
+  },
+  "650": {
+    "backdrop": "castle-chamber",
+    "overlays": []
+  },
+  "651": {
+    "backdrop": "forest-path-day",
+    "overlays": [
+      "sprite:MONKEY"
+    ]
+  },
+  "652": {
+    "backdrop": "river-shore",
+    "overlays": []
+  },
+  "653": {
+    "backdrop": "forest-path-day",
+    "overlays": []
+  },
+  "654": {
+    "backdrop": "castle-chamber",
+    "overlays": []
+  },
+  "655": {
+    "backdrop": "castle-exterior",
+    "overlays": []
+  }
+}

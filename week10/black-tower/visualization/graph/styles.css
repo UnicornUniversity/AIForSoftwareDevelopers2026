@@ -1,0 +1,12 @@
+html, body { margin: 0; padding: 0; height: 100%; background: #d3d3d3; color: #ffffff; font-family: 'Segoe UI', system-ui, sans-serif; }
+header { padding: 12px 20px; display: flex; align-items: center; gap: 16px; background: #0d1117; border-bottom: 1px solid #21262d; }
+header h1 { margin: 0; font-size: 18px; font-weight: 600; }
+.legend { display: flex; gap: 8px; }
+.chip { padding: 2px 10px; border-radius: 12px; font-size: 12px; color: #fff; border: 1px solid #30363d; }
+#chart { width: 100%; height: calc(100vh - 56px); }
+.modal { position: fixed; inset: 0; background: rgba(0,0,0,0.6); display: flex; align-items: center; justify-content: center; z-index: 10; }
+.modal.hidden { display: none; }
+.modal-content { background: #161b22; color: #fff; border: 1px solid #30363d; border-radius: 8px; max-width: 700px; width: 90%; max-height: 80vh; overflow: auto; padding: 20px; position: relative; }
+.modal-content h2 { margin-top: 0; }
+.modal-content pre { white-space: pre-wrap; word-break: break-word; font-family: 'Segoe UI', system-ui, sans-serif; font-size: 14px; line-height: 1.5; margin: 0; }
+#close-modal { position: absolute; top: 8px; right: 12px; background: transparent; color: #fff; border: none; font-size: 24px; cursor: pointer; }

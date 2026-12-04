@@ -1,0 +1,18 @@
+# Which topping classes are kinds of MeatTopping?
+#
+# Shows that membership in a category comes from the class hierarchy, not from
+# the word "meat" appearing in a name. Run it against ontology/pizza.owl in
+# Protégé (Window -> Tabs -> SPARQL Query).
+#
+# Expected: 5 rows - Chicken, Ham, Hot spiced beef, Parma ham, Peperoni sausage.
+
+PREFIX pizza: <http://www.co-ode.org/ontologies/pizza/pizza.owl#>
+PREFIX rdfs:  <http://www.w3.org/2000/01/rdf-schema#>
+
+SELECT ?topping ?label WHERE {
+  ?topping rdfs:subClassOf* pizza:MeatTopping ;
+           rdfs:label ?label .
+  FILTER (LANG(?label) = "en")
+  FILTER (?topping != pizza:MeatTopping)
+}
+ORDER BY ?label

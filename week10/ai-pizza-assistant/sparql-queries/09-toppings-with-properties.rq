@@ -1,0 +1,70 @@
+# List every topping with the properties the ontology gives it.
+#
+# "Topping" means any class that reaches pizza:PizzaTopping through
+# rdfs:subClassOf: the eight category classes (CheeseTopping, MeatTopping, ...)
+# plus the 40 finer classes beneath them, 48 classes in all.
+#
+# The properties come from two different places, and the query reads both:
+#
+#   * annotations - rdfs:label is the class name (ArtichokeTopping),
+#     skos:prefLabel is the display name (Artichoke);
+#   * OWL restrictions - pizza.owl never asserts "artichoke is mild" as a
+#     triple. It attaches an anonymous restriction to the class:
+#       ArtichokeTopping rdfs:subClassOf [ owl:onProperty pizza:hasSpiciness ;
+#                                          owl:someValuesFrom pizza:Mild ]
+#     so spiciness and country of origin are read through the blank node with
+#     owl:onProperty and owl:someValuesFrom / owl:hasValue.
+#
+# A blank cell means "not asserted", not "none". In particular, Red Onion has
+# no spiciness of its own; it is Medium only because OnionTopping is, and that
+# inheritance needs a reasoner. The same open-world rule as 07.
+#
+# Expected: 49 rows for 48 classes. CheeseyVegetableTopping appears twice
+# because it has two parents (CheeseTopping and VegetableTopping). The eight
+# category classes have a blank category because their parent is PizzaTopping
+# itself. MozzarellaTopping is the only topping with a country of origin
+# (Italy), and CheeseyVegetableTopping is the only one without a prefLabel.
+
+PREFIX pizza: <http://www.co-ode.org/ontologies/pizza/pizza.owl#>
+PREFIX owl:   <http://www.w3.org/2002/07/owl#>
+PREFIX rdfs:  <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX skos:  <http://www.w3.org/2004/02/skos/core#>
+
+SELECT ?topping ?label ?prefLabel ?category ?spiciness ?origin WHERE {
+  ?topping rdfs:subClassOf* pizza:PizzaTopping .
+  FILTER (?topping != pizza:PizzaTopping)
+
+  ?topping rdfs:label ?label .
+  FILTER (LANG(?label) = "en")
+
+  OPTIONAL {
+    ?topping skos:prefLabel ?prefLabel .
+    FILTER (LANG(?prefLabel) = "en")
+  }
+
+  # Top-level category: keep walking up until the class whose own parent is
+  # PizzaTopping. Nested toppings such as Sundried Tomato resolve to Vegetable,
+  # not to their immediate parent TomatoTopping.
+  OPTIONAL {
+    ?topping rdfs:subClassOf+ ?category .
+    ?category rdfs:subClassOf pizza:PizzaTopping .
+  }
+
+  # Spiciness: pizza:hasSpiciness with owl:someValuesFrom Hot / Medium / Mild.
+  OPTIONAL {
+    ?topping rdfs:subClassOf ?spicinessRestriction .
+    ?spicinessRestriction a owl:Restriction ;
+                          owl:onProperty pizza:hasSpiciness ;
+                          owl:someValuesFrom ?spiciness .
+  }
+
+  # Country of origin: pizza:hasCountryOfOrigin with owl:hasValue Italy.
+  # Italy is a named individual with no label, so the IRI is returned as-is.
+  OPTIONAL {
+    ?topping rdfs:subClassOf ?originRestriction .
+    ?originRestriction a owl:Restriction ;
+                       owl:onProperty pizza:hasCountryOfOrigin ;
+                       owl:hasValue ?origin .
+  }
+}
+ORDER BY ?label ?category

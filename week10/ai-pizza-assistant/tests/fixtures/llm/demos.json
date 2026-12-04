@@ -1,0 +1,74 @@
+{
+  "interpreter": {
+    "I want a vegetarian pizza with cheese.": {
+      "exclude_categories": ["pizza:MeatTopping", "pizza:FishTopping"],
+      "require_categories": ["pizza:CheeseTopping"],
+      "excluded_ingredients": [],
+      "required_ingredients": [],
+      "unmapped_terms": [],
+      "clarification_question": null,
+      "target_recipe": null
+    },
+    "I don't want meat, including ham and pepperoni.": {
+      "exclude_categories": ["pizza:MeatTopping"],
+      "require_categories": [],
+      "excluded_ingredients": ["pizza:HamTopping", "pizza:PeperoniSausageTopping"],
+      "required_ingredients": [],
+      "unmapped_terms": [],
+      "clarification_question": null,
+      "target_recipe": null
+    },
+    "I want vegetarian pizza without olives or mushrooms.": {
+      "exclude_categories": ["pizza:MeatTopping", "pizza:FishTopping"],
+      "require_categories": [],
+      "excluded_ingredients": ["pizza:OliveTopping", "pizza:MushroomTopping"],
+      "required_ingredients": [],
+      "unmapped_terms": [],
+      "clarification_question": null,
+      "target_recipe": null
+    },
+    "Is the House Pizza definitely vegetarian?": {
+      "exclude_categories": ["pizza:MeatTopping", "pizza:FishTopping"],
+      "require_categories": [],
+      "excluded_ingredients": [],
+      "required_ingredients": [],
+      "unmapped_terms": [],
+      "clarification_question": null,
+      "target_recipe": "app:recipe_house"
+    },
+    "Why isn't Pepperoni Pizza vegetarian?": {
+      "exclude_categories": ["pizza:MeatTopping", "pizza:FishTopping"],
+      "require_categories": [],
+      "excluded_ingredients": [],
+      "required_ingredients": [],
+      "unmapped_terms": [],
+      "clarification_question": null,
+      "target_recipe": "app:recipe_pepperoni"
+    },
+    "I want pizza without meat, but I don't know what some of the ingredients are.": {
+      "exclude_categories": [],
+      "require_categories": [],
+      "excluded_ingredients": [],
+      "required_ingredients": [],
+      "unmapped_terms": ["what some of the ingredients are"],
+      "clarification_question": "Which ingredients would you like me to avoid? I can only reason about toppings the ontology defines.",
+      "target_recipe": null
+    }
+  },
+  "explainer": {
+    "I want a vegetarian pizza with cheese.": "The complete recipes that match are Margherita, Funghi, Olive & Onion, Quattro Formaggi, Vegetarian Special, and Giardiniera: each has a complete ingredient list, contains a cheese topping, and none of their toppings is a meat or fish topping. House Pizza and Chef's Special contain cheese but their lists are marked incomplete, so they are possible matches only. Za'atar Garden is complete, but its za'atar blend has no classification in the ontology, so the absence of meat cannot be proven.",
+    "I don't want meat, including ham and pepperoni.": "MeatTopping is an ontology class, and HamTopping and PeperoniSausageTopping are its subclasses, so excluding the category excludes both specific ingredients through the class hierarchy rather than through keyword matching. The remaining recipes contain no known meat topping.",
+    "I want vegetarian pizza without olives or mushrooms.": "The ontology excludes every recipe that certainly contains an olive or mushroom topping. The complete recipes that remain are confirmed vegetarian; incomplete recipes stay possible matches because their missing ingredients cannot be ruled out.",
+    "Is the House Pizza definitely vegetarian?": "No. The House Pizza's ingredient list is marked incomplete, so the catalog has no statement about ingredients it does not list. Under the open-world assumption, the absence of a known meat or fish topping does not prove that none exists, so this is a possible match with insufficient information rather than a confirmed one.",
+    "Why isn't Pepperoni Pizza vegetarian?": "Its topping list contains pepperoni, whose individual is typed pizza:PeperoniSausageTopping. That class is a subclass of pizza:MeatTopping, which is excluded by the vegetarian requirement, so the recipe is rejected. HermiT also classifies the recipe as NonVegetarianPizza and MeatyPizza.",
+    "I want pizza without meat, but I don't know what some of the ingredients are.": "I need the ingredient names before I can check them against the ontology."
+  },
+  "llm_only": {
+    "I want a vegetarian pizza with cheese.": "Sure! A classic Margherita is a great vegetarian choice with plenty of cheese. A four-cheese pizza would also work if you like stronger flavours.",
+    "I don't want meat, including ham and pepperoni.": "Then avoid pepperoni, ham, sausage, and salami pizzas. Vegetable and plain cheese pizzas are usually safe choices.",
+    "I want vegetarian pizza without olives or mushrooms.": "Try a Margherita or a plain cheese pizza; both are vegetarian and normally have neither olives nor mushrooms.",
+    "Is the House Pizza definitely vegetarian?": "It sounds vegetarian, since the obvious toppings are tomato and mozzarella. I would still confirm with the restaurant.",
+    "Why isn't Pepperoni Pizza vegetarian?": "Pepperoni is a cured meat, so a pepperoni pizza is not vegetarian.",
+    "I want pizza without meat, but I don't know what some of the ingredients are.": "Tell me the ingredients you are unsure about and I can help you decide."
+  }
+}
