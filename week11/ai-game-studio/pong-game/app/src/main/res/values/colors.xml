@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="pong_background">#FF000000</color>
+    <color name="pong_letterbox">#FF000000</color>
+    <color name="pong_foreground">#FFFFFFFF</color>
+    <color name="pong_center_line">#FF444444</color>
+</resources>

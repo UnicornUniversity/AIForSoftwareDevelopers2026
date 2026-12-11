@@ -1,0 +1,10 @@
+.env
+.venv/
+.idea/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Generated benchmark output
+results/*.json
+!results/.gitkeep

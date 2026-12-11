@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Pong</string>
+    <string name="menu_title">PONG</string>
+    <string name="menu_control_hint">Player 1: left half - hold the upper or lower area to move.\nPlayer 2: right half - hold the upper or lower area to move.</string>
+    <string name="play">PLAY</string>
+    <string name="play_again">PLAY AGAIN</string>
+    <string name="menu">MENU</string>
+    <string name="winner_left">PLAYER 1 WINS</string>
+    <string name="winner_right">PLAYER 2 WINS</string>
+    <string name="final_score">Final score %1$d - %2$d</string>
+</resources>
