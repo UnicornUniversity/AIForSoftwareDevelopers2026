@@ -1,0 +1,150 @@
+{
+  "note": "SYNTHETIC TRAINING DATA — NOT A REAL COMPANY. Mock mailbox only. No message was sent.",
+  "mailbox": "marek.novak@myparcel.test",
+  "generated_for": "MyParcel Partner Scout demo",
+  "messages": [
+    {
+      "id": "M-001",
+      "thread_id": "T-001",
+      "date": "2026-11-02T09:12:00Z",
+      "from": "marek.novak@myparcel.test",
+      "to": "planning@vandijktransport.test",
+      "subject": "Kennismaking — groupage Praag/Rotterdam",
+      "direction": "outbound",
+      "simulated": true,
+      "body": "Goedemorgen,\n\nMijn naam is Marek Novák van MyParcel. Wij bundelen zendingen van Tsjechië naar Nederland en zoeken een vaste partner voor de lijnen Rotterdam–Praag en Amsterdam–Brno.\n\nKunt u aangeven welke capaciteit u wekelijks beschikbaar heeft, of groupage mogelijk is en welke indicatieve doorlooptijd u hanteert? Onze volumes liggen nu tussen 20 en 60 m³ per zending.\n\nMet vriendelijke groet,\nMarek Novák\nMyParcel (fictief)"
+    },
+    {
+      "id": "M-002",
+      "thread_id": "T-001",
+      "date": "2026-11-03T08:40:00Z",
+      "from": "planning@vandijktransport.test",
+      "to": "marek.novak@myparcel.test",
+      "subject": "Re: Kennismaking — groupage Praag/Rotterdam",
+      "direction": "inbound",
+      "simulated": true,
+      "body": "Hallo Marek,\n\nDank voor uw bericht. Ja, wij kunnen dit verzorgen.\n\n- Rotterdam → Praag: 120 m³ per week, twee afvaarten.\n- Amsterdam → Brno: 90 m³ per week, twee afvaarten.\n- Groupage is toegestaan vanaf 1 pallet.\n- Doorlooptijd 2 tot 3 werkdagen.\n- Indicatief tarief vanaf €38 per m³.\n\nWat verwacht u de komende maanden aan volume? Dan kunnen wij capaciteit reserveren.\n\nGroet,\nPlanning Van Dijk"
+    },
+    {
+      "id": "M-003",
+      "thread_id": "T-002",
+      "date": "2026-11-02T09:20:00Z",
+      "from": "marek.novak@myparcel.test",
+      "to": "info@zuidwestvracht.test",
+      "subject": "Groupage naar Tsjechië",
+      "direction": "outbound",
+      "simulated": true,
+      "body": "Goedemorgen,\n\nWij zoeken een vervoerder voor groupage van Nederland naar Praag en Brno. Kunt u ons een indicatie geven van uw capaciteit en tarieven?\n\nMet vriendelijke groet,\nMarek Novák\nMyParcel (fictief)"
+    },
+    {
+      "id": "M-004",
+      "thread_id": "T-002",
+      "date": "2026-11-04T11:05:00Z",
+      "from": "info@zuidwestvracht.test",
+      "to": "marek.novak@myparcel.test",
+      "subject": "Re: Groupage naar Tsjechië",
+      "direction": "inbound",
+      "simulated": true,
+      "body": "Hallo Marek,\n\nBedankt voor uw aanvraag. Wij rijden niet op Tsjechië of Midden-Europa; ons werkgebied is Zuidwest-Nederland en de Belgische grensstreek. Voor deze route kunnen wij u niet helpen.\n\nSucces met uw zoektocht.\n\nGroet,\nZuidwest Vracht"
+    },
+    {
+      "id": "M-005",
+      "thread_id": "T-003",
+      "date": "2026-11-02T09:35:00Z",
+      "from": "marek.novak@myparcel.test",
+      "to": "info@noordzeegroupage.test",
+      "subject": "Vraag: groupage Utrecht–Praag",
+      "direction": "outbound",
+      "simulated": true,
+      "body": "Goedemorgen,\n\nWij zoeken een groupagepartner voor de lijn Utrecht–Praag. Kunt u aangeven welke capaciteit u wekelijks heeft en welk tarief u hanteert?\n\nMet vriendelijke groet,\nMarek Novák\nMyParcel (fictief)"
+    },
+    {
+      "id": "M-006",
+      "thread_id": "T-003",
+      "date": "2026-11-05T15:22:00Z",
+      "from": "info@noordzeegroupage.test",
+      "to": "marek.novak@myparcel.test",
+      "subject": "Re: Vraag: groupage Utrecht–Praag",
+      "direction": "inbound",
+      "simulated": true,
+      "body": "Hallo Marek,\n\nDat kan zeker, maar wij hebben geen vaste weekcapaciteit. Die hangt af van de zendingen die wij al hebben. Kunt u per aanvraag de ophaalplaats, bestemming, het volume en de gewenste week doorgeven? Dan bevestigen wij binnen twee werkdagen of het past.\n\nEen tarief kunnen wij pas noemen als wij het volume en het laadvenster kennen.\n\nGroet,\nNoordzee Groupage"
+    },
+    {
+      "id": "M-007",
+      "thread_id": "T-004",
+      "date": "2026-11-02T09:50:00Z",
+      "from": "marek.novak@myparcel.test",
+      "to": "sales@maasenwaal.test",
+      "subject": "Deelvrachten Rotterdam–Praag",
+      "direction": "outbound",
+      "simulated": true,
+      "body": "Goedemorgen,\n\nWij zoeken capaciteit voor deelvrachten van Rotterdam naar Praag, ongeveer 40 m³ per zending. Kunt u een tarief en doorlooptijd aangeven?\n\nMet vriendelijke groet,\nMarek Novák\nMyParcel (fictief)"
+    },
+    {
+      "id": "M-008",
+      "thread_id": "T-004",
+      "date": "2026-11-06T10:10:00Z",
+      "from": "sales@maasenwaal.test",
+      "to": "marek.novak@myparcel.test",
+      "subject": "Re: Deelvrachten Rotterdam–Praag",
+      "direction": "inbound",
+      "simulated": true,
+      "body": "Hallo Marek,\n\nWij kunnen Rotterdam–Praag aanbieden onder de volgende voorwaarden:\n\n- minimaal 40 m³ per boeking;\n- €45 per m³, exclusief brandstoftoeslag;\n- doorlooptijd 3 tot 4 werkdagen;\n- boeken uiterlijk donderdag 12:00 voor afvaart in de volgende week;\n- bij annulering binnen 48 uur rekenen wij 50% van het tarief.\n\nKunt u voor twee weken capaciteit reserveren? Dan houden wij de ruimte vrij.\n\nGroet,\nSales Maas & Waal"
+    },
+    {
+      "id": "M-009",
+      "thread_id": "T-005",
+      "date": "2026-11-02T10:02:00Z",
+      "from": "marek.novak@myparcel.test",
+      "to": "planning@brabantbulkwagen.test",
+      "subject": "Volledige ladingen naar Praag",
+      "direction": "outbound",
+      "simulated": true,
+      "body": "Goedemorgen,\n\nWij zoeken een vervoerder voor volledige ladingen van Eindhoven naar Praag. Kunt u aangeven of u deze route rijdt en wat de voorwaarden zijn?\n\nMet vriendelijke groet,\nMarek Novák\nMyParcel (fictief)"
+    },
+    {
+      "id": "M-010",
+      "thread_id": "T-005",
+      "date": "2026-11-06T08:15:00Z",
+      "from": "marek.novak@myparcel.test",
+      "to": "planning@brabantbulkwagen.test",
+      "subject": "Re: Volledige ladingen naar Praag",
+      "direction": "outbound",
+      "simulated": true,
+      "body": "Goedemorgen,\n\nIk volg mijn bericht van maandag op. Wij hebben volgende week een lading van ongeveer 70 m³ naar Praag. Kunt u deze week laten weten of u kunt rijden?\n\nMet vriendelijke groet,\nMarek Novák\nMyParcel (fictief)"
+    },
+    {
+      "id": "M-011",
+      "thread_id": "T-005",
+      "date": "2026-11-09T16:45:00Z",
+      "from": "planning@brabantbulkwagen.test",
+      "to": "marek.novak@myparcel.test",
+      "subject": "Re: Volledige ladingen naar Praag",
+      "direction": "inbound",
+      "simulated": true,
+      "body": "Hallo Marek,\n\nPraag is soms mogelijk, maar alleen als volledige lading. Het hangt af van de week en van de terugvracht. Laat weten welke week en welk volume, dan kijken wij of het past.\n\nGroet,\nPlanning Brabant Bulkwagen"
+    },
+    {
+      "id": "M-012",
+      "thread_id": "T-006",
+      "date": "2026-11-02T10:20:00Z",
+      "from": "marek.novak@myparcel.test",
+      "to": "dispatch@hollandsvrachtnetwerk.test",
+      "subject": "Dagelijkse lijn Den Haag–Praag",
+      "direction": "outbound",
+      "simulated": true,
+      "body": "Goedemorgen,\n\nWij zoeken een dagelijkse lijn van de Randstad naar Praag, ongeveer 30 m³ per zending. Kunt u capaciteit en tarief bevestigen?\n\nMet vriendelijke groet,\nMarek Novák\nMyParcel (fictief)"
+    },
+    {
+      "id": "M-013",
+      "thread_id": "T-006",
+      "date": "2026-11-03T14:30:00Z",
+      "from": "dispatch@hollandsvrachtnetwerk.test",
+      "to": "marek.novak@myparcel.test",
+      "subject": "Re: Dagelijkse lijn Den Haag–Praag",
+      "direction": "inbound",
+      "simulated": true,
+      "body": "Hallo Marek,\n\nBevestigd: Den Haag → Praag, dagelijks, 60 m³ per dag, groupage vanaf 1 pallet, doorlooptijd 2 werkdagen, €52 per m³ inclusief brandstoftoeslag. Minimale boeking 5 m³.\n\nLet op: de ophaalplaats is Den Haag. Ophalen in Rotterdam kan tegen een toeslag van €90 per rit.\n\nGroet,\nDispatch Hollands Vrachtnetwerk"
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+invoice_id,carrier,invoice_date,due_date,amount_eur,status,note
+INV-2026-001,Van Dijk Transport,2026-09-03,2026-10-03,1900.00,PAID,Rotterdam-Prague groupage
+INV-2026-002,Maas & Waal Cargo,2026-09-08,2026-10-23,1800.00,PAID,45-day terms per contract
+INV-2026-003,Noordzee Groupage,2026-09-15,2026-10-15,760.00,PAID,Utrecht-Prague groupage
+INV-2026-004,Van Dijk Transport,2026-09-22,2026-10-22,2210.00,PAID,Amsterdam-Brno groupage
+INV-2026-005,Hollands Vrachtnetwerk,2026-09-29,2026-10-13,2450.00,PAID,Den Haag-Prague daily line
+INV-2026-006,Van Dijk Transport,2026-10-06,2026-11-05,1640.00,PAID,Includes disputed EUR 120 fuel surcharge
+INV-2026-007,Maas & Waal Cargo,2026-10-20,2026-11-14,900.00,OPEN,Payment reminder issued

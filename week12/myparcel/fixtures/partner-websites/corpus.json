@@ -1,0 +1,55 @@
+{
+  "note": "SYNTHETIC TRAINING DATA — NOT A REAL COMPANY. Local fictional carrier website corpus.",
+  "generated_for": "MyParcel Partner Scout demo",
+  "carriers": [
+    {
+      "site_id": "van-dijk-transport",
+      "company": "Van Dijk Transport BV",
+      "city": "Rotterdam",
+      "domain": "vandijktransport.test",
+      "page": "van-dijk-transport/index.html"
+    },
+    {
+      "site_id": "maas-en-waal-cargo",
+      "company": "Maas & Waal Cargo BV",
+      "city": "Nijmegen",
+      "domain": "maasenwaal.test",
+      "page": "maas-en-waal-cargo/index.html"
+    },
+    {
+      "site_id": "zuidwest-vracht",
+      "company": "Zuidwest Vracht BV",
+      "city": "Breda",
+      "domain": "zuidwestvracht.test",
+      "page": "zuidwest-vracht/index.html"
+    },
+    {
+      "site_id": "randstad-stadsdistributie",
+      "company": "Randstad Stadsdistributie",
+      "city": "Amsterdam",
+      "domain": "randstadstadsdistributie.test",
+      "page": "randstad-stadsdistributie/index.html"
+    },
+    {
+      "site_id": "noordzee-groupage",
+      "company": "Noordzee Groupage BV",
+      "city": "Utrecht",
+      "domain": "noordzeegroupage.test",
+      "page": "noordzee-groupage/index.html"
+    },
+    {
+      "site_id": "brabant-bulkwagen",
+      "company": "Brabant Bulkwagen BV",
+      "city": "Eindhoven",
+      "domain": "brabantbulkwagen.test",
+      "page": "brabant-bulkwagen/index.html"
+    },
+    {
+      "site_id": "hollands-vrachtnetwerk",
+      "company": "Hollands Vrachtnetwerk",
+      "city": "Den Haag",
+      "domain": "hollandsvrachtnetwerk.test",
+      "page": "hollands-vrachtnetwerk/index.html"
+    }
+  ]
+}

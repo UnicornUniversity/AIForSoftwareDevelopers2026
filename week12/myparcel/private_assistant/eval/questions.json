@@ -1,0 +1,115 @@
+[
+  {
+    "question": "What happens if we cancel a truck at short notice?",
+    "expected": [
+      "contracts/01-van-dijk-supplier-contract.md#3. Commercial terms",
+      "contracts/02-maas-en-waal-terms.md#2. Booking and cancellation"
+    ]
+  },
+  {
+    "question": "How late can we book space for next week's departure?",
+    "expected": ["contracts/02-maas-en-waal-terms.md#2. Booking and cancellation"]
+  },
+  {
+    "question": "Which carrier accepts liability of fifty thousand euro for one incident?",
+    "expected": ["contracts/01-van-dijk-supplier-contract.md#3. Commercial terms"]
+  },
+  {
+    "question": "What is the highest price per cubic metre our internal policy allows?",
+    "expected": ["contracts/04-internal-purchasing-policy.md#4. Standard commercial terms"]
+  },
+  {
+    "question": "Who has to approve a purchase worth more than ten thousand euros?",
+    "expected": ["contracts/04-internal-purchasing-policy.md#3. Approval thresholds"]
+  },
+  {
+    "question": "How much notice is required to stop working with Maas and Waal?",
+    "expected": ["contracts/02-maas-en-waal-terms.md#6. Termination"]
+  },
+  {
+    "question": "Which partner agreement is only a framework without fixed capacity commitments?",
+    "expected": ["contracts/03-noordzee-groupage-agreement.md#1. Nature of the agreement"]
+  },
+  {
+    "question": "Where are the company's confidential records allowed to be analysed?",
+    "expected": ["contracts/04-internal-purchasing-policy.md#7. Private documents"]
+  },
+  {
+    "question": "What time of day can goods be loaded at Van Dijk?",
+    "expected": ["contracts/01-van-dijk-supplier-contract.md#2. Operational terms"]
+  },
+  {
+    "question": "Does a haulier receive access to our internal contracts and ledger?",
+    "expected": [
+      "contracts/01-van-dijk-supplier-contract.md#4. Data protection",
+      "contracts/02-maas-en-waal-terms.md#5. Confidentiality"
+    ]
+  },
+  {
+    "question": "What is the missing amount in the fuel surcharge explanation?",
+    "expected": [
+      "financial-data/payment-notices/PN-001-van-dijk-fuel-surcharge.md#Subject: fuel surcharge on invoice INV-2026-006"
+    ]
+  },
+  {
+    "question": "Who is sending us a reminder about an unpaid bill?",
+    "expected": [
+      "financial-data/payment-notices/PN-002-maas-en-waal-reminder.md#Subject: first reminder — invoice INV-2026-007"
+    ]
+  },
+  {
+    "question": "Which transport firm told us they do not serve the Czech Republic?",
+    "expected": ["simulated-emails/inbox.json#M-004"]
+  },
+  {
+    "question": "Which Dutch carrier does not guarantee fixed weekly space on Utrecht–Prague?",
+    "expected": ["simulated-emails/inbox.json#M-006"]
+  },
+  {
+    "question": "Which company runs a daily service from The Hague and charges a pickup surcharge in Rotterdam?",
+    "expected": ["simulated-emails/inbox.json#M-013"]
+  },
+  {
+    "question": "Who can only take whole truckloads to Prague?",
+    "expected": ["simulated-emails/inbox.json#M-011"]
+  },
+  {
+    "question": "Which carrier needs bookings no later than Thursday noon?",
+    "expected": [
+      "contracts/02-maas-en-waal-terms.md#2. Booking and cancellation",
+      "simulated-emails/inbox.json#M-008"
+    ]
+  },
+  {
+    "question": "What is the maximum height allowed for consolidated cargo?",
+    "expected": ["contracts/01-van-dijk-supplier-contract.md#2. Operational terms"]
+  },
+  {
+    "question": "When must we pay Van Dijk's invoice?",
+    "expected": ["contracts/01-van-dijk-supplier-contract.md#3. Commercial terms"]
+  },
+  {
+    "question": "Which carrier charges a 1.5 percent monthly penalty for late payment?",
+    "expected": ["contracts/02-maas-en-waal-terms.md#3. Payment"]
+  },
+  {
+    "question": "What is the capital of Australia?",
+    "expected": []
+  },
+  {
+    "question": "Who won the football championship in 2024?",
+    "expected": []
+  },
+  {
+    "question": "Which planet is closest to the sun?",
+    "expected": []
+  },
+  {
+    "question": "How do I bake sourdough bread at home?",
+    "expected": []
+  },
+  {
+    "question": "What is the weather forecast for tomorrow?",
+    "expected": []
+  }
+]

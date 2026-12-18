@@ -1,0 +1,127 @@
+name: CI
+
+# Pull-request and main-branch quality gate. This workflow never deploys, never
+# receives cloud credentials and never sends private assistant data anywhere.
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+env:
+  PYTHON_VERSION: "3.13"
+  NODE_VERSION: "22"
+
+jobs:
+  backend:
+    name: Backend and Partner Scout
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ env.PYTHON_VERSION }}
+          cache: pip
+          cache-dependency-path: backend/requirements.txt
+      - name: Install Python dependencies
+        run: python -m pip install --upgrade pip && python -m pip install -r backend/requirements.txt
+      - name: Ruff
+        run: |
+          python -m ruff check backend/app backend/tests
+          python -m ruff check partner_scout
+      - name: Backend tests
+        run: python -m pytest backend/tests
+      - name: Partner Scout tests
+        run: python -m pytest partner_scout/tests
+
+  assistant:
+    name: Private Assistant
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ env.PYTHON_VERSION }}
+          cache: pip
+          cache-dependency-path: private_assistant/requirements.txt
+      - name: Install Python dependencies
+        run: python -m pip install --upgrade pip && python -m pip install -r private_assistant/requirements.txt
+      - name: Ruff
+        run: python -m ruff check private_assistant
+      - name: Tests
+        run: python -m pytest private_assistant/tests
+
+  web:
+    name: Web
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    defaults:
+      run:
+        working-directory: web
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: ${{ env.NODE_VERSION }}
+          cache: npm
+          cache-dependency-path: web/package-lock.json
+      - name: Install dependencies
+        run: npm ci
+      - name: Lint
+        run: npm run lint
+      - name: Type-check
+        run: npm run typecheck
+      - name: Tests
+        run: npm test
+      - name: Build
+        run: npm run build
+
+  mobile:
+    name: Mobile TypeScript and tests
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    defaults:
+      run:
+        working-directory: mobile
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: ${{ env.NODE_VERSION }}
+          cache: npm
+          cache-dependency-path: mobile/package-lock.json
+      - name: Install dependencies
+        run: npm ci
+      - name: Type-check
+        run: npm run typecheck
+      - name: Tests
+        run: npm test
+
+  ci-complete:
+    name: CI complete
+    # Single check suitable for branch protection. Runs even when a dependency
+    # job fails so the gate reports failure instead of staying pending.
+    if: always()
+    needs: [backend, assistant, web, mobile]
+    runs-on: ubuntu-latest
+    steps:
+      - name: Verify every required job succeeded
+        env:
+          NEEDS: ${{ toJSON(needs) }}
+        run: |
+          echo "$NEEDS"
+          if echo "$NEEDS" | grep -Eq '"result": "(failure|cancelled|skipped)"'; then
+            echo "One or more required jobs did not succeed." >&2
+            exit 1
+          fi
+          echo "All required jobs succeeded."

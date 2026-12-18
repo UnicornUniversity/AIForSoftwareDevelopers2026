@@ -252,3 +252,5 @@ __marimo__/
 week08/universal-database-access/uv.lock
 /week08/universal-database-agent/docs
 week08/universal-database-agent/uv.lock
+/week12/decompilation-deobfuscation/dotnet/bin
+/week12/decompilation-deobfuscation/dotnet/obj

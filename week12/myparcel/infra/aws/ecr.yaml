@@ -1,0 +1,47 @@
+AWSTemplateFormatVersion: "2010-09-09"
+Description: >-
+  Private ECR repository for the MyParcel demo backend image. Creating this stack is a
+  state-changing AWS action and requires explicit human approval.
+
+Resources:
+  Repository:
+    Type: AWS::ECR::Repository
+    Properties:
+      RepositoryName: myparcel-backend
+      ImageTagMutability: IMMUTABLE
+      ImageScanningConfiguration:
+        ScanOnPush: true
+      EncryptionConfiguration:
+        EncryptionType: AES256
+      LifecyclePolicy:
+        LifecyclePolicyText: |
+          {
+            "rules": [
+              {
+                "rulePriority": 1,
+                "description": "Keep the five most recent demo images",
+                "selection": {
+                  "tagStatus": "any",
+                  "countType": "imageCountMoreThan",
+                  "countNumber": 5
+                },
+                "action": {"type": "expire"}
+              }
+            ]
+          }
+      Tags:
+        - Key: Project
+          Value: myparcel-demo
+        - Key: DataClass
+          Value: synthetic
+
+Outputs:
+  RepositoryUri:
+    Description: Repository URI without a tag.
+    Value: !GetAtt Repository.RepositoryUri
+  RepositoryArn:
+    Description: Repository ARN, used by deployment and teardown commands.
+    Value: !GetAtt Repository.Arn
+  RepositoryName:
+    Description: Repository name.
+    Value: !Ref Repository

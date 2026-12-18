@@ -1,0 +1,13 @@
+entry_id,date,type,counterparty,description,amount_eur,currency,reference
+L-1001,2026-09-02,REVENUE,Customer A,Shipment MP-2026-0901 Prague-Rotterdam,2280.00,EUR,MP-2026-0901
+L-1002,2026-09-03,EXPENSE,Van Dijk Transport,Carrier invoice VD-2026-091,1900.00,EUR,VD-2026-091
+L-1003,2026-09-05,REVENUE,Customer B,Shipment MP-2026-0902 Brno-Amsterdam,1440.00,EUR,MP-2026-0902
+L-1004,2026-09-08,EXPENSE,Maas & Waal Cargo,Carrier invoice MW-2026-044,1800.00,EUR,MW-2026-044
+L-1005,2026-09-12,REVENUE,Customer C,Shipment MP-2026-0903 Ostrava-Utrecht,1180.00,EUR,MP-2026-0903
+L-1006,2026-09-15,EXPENSE,Noordzee Groupage,Carrier invoice NG-2026-017,760.00,EUR,NG-2026-017
+L-1007,2026-09-19,REVENUE,Customer D,Shipment MP-2026-0904 Vienna-Amsterdam,2660.00,EUR,MP-2026-0904
+L-1008,2026-09-22,EXPENSE,Van Dijk Transport,Carrier invoice VD-2026-098,2210.00,EUR,VD-2026-098
+L-1009,2026-09-26,REVENUE,Customer E,Shipment MP-2026-0905 Krakow-Rotterdam,3120.00,EUR,MP-2026-0905
+L-1010,2026-09-29,EXPENSE,Hollands Vrachtnetwerk,Carrier invoice HV-2026-071,2450.00,EUR,HV-2026-071
+L-1011,2026-10-03,REVENUE,Customer F,Shipment MP-2026-0906 Prague-Utrecht,980.00,EUR,MP-2026-0906
+L-1012,2026-10-06,EXPENSE,Van Dijk Transport,Carrier invoice VD-2026-104,1520.00,EUR,VD-2026-104

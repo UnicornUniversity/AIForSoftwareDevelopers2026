@@ -1,0 +1,46 @@
+{
+  "company-a": [
+    {
+      "id": "A-1042",
+      "name": "Aisha Patel",
+      "email": "aisha.patel@acme-corp.example",
+      "department": "Engineering",
+      "manager_id": "A-0101",
+      "salary_eur": 78000,
+      "ssn_like": "111-22-3333",
+      "start_date": "2022-04-12"
+    },
+    {
+      "id": "A-1043",
+      "name": "John Smith",
+      "email": "john.smith@acme-corp.example",
+      "department": "Engineering",
+      "manager_id": "A-0101",
+      "salary_eur": 78000,
+      "ssn_like": "111-44-5555",
+      "start_date": "2022-04-12"
+    },
+    {
+      "id": "A-0101",
+      "name": "Maria Novak",
+      "email": "maria.novak@acme-corp.example",
+      "department": "Engineering",
+      "manager_id": null,
+      "salary_eur": 132000,
+      "ssn_like": "222-33-4444",
+      "start_date": "2018-09-01"
+    }
+  ],
+  "company-b": [
+    {
+      "id": "B-2010",
+      "name": "Sven Lindgren",
+      "email": "sven.lindgren@globex.example",
+      "department": "Product",
+      "manager_id": null,
+      "salary_eur": 95000,
+      "ssn_like": "555-66-7777",
+      "start_date": "2021-02-15"
+    }
+  ]
+}

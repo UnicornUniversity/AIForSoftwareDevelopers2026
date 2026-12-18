@@ -1,0 +1,110 @@
+AWSTemplateFormatVersion: "2010-09-09"
+Description: >-
+  MyParcel synthetic demo backend on AWS App Runner. Stateless, single-instance,
+  ephemeral SQLite. Not production infrastructure. Creating this stack is a
+  state-changing AWS action and requires explicit human approval.
+
+Parameters:
+  ImageUri:
+    Type: String
+    Description: Full ECR image URI including an immutable tag, for example 123456789012.dkr.ecr.eu-central-1.amazonaws.com/myparcel-backend:git-abc1234
+  CorsOrigins:
+    Type: String
+    Default: http://localhost:5173
+    Description: Comma-separated browser origins allowed to call the API.
+  OwnerAccessCode:
+    Type: String
+    Default: demo-owner
+    NoEcho: true
+    MinLength: 8
+    Description: Demo-only owner login code. Change it for any shared deployment.
+  OwnerToken:
+    Type: String
+    Default: demo-owner-token
+    NoEcho: true
+    MinLength: 8
+    Description: Demo-only static owner bearer token. Change it for any shared deployment.
+
+Resources:
+  # One instance only: each instance has its own ephemeral SQLite file, so scaling
+  # would show different data to different users.
+  SingleInstanceScaling:
+    Type: AWS::AppRunner::AutoScalingConfiguration
+    Properties:
+      AutoScalingConfigurationName: myparcel-demo-single
+      MaxConcurrency: 100
+      MinSize: 1
+      MaxSize: 1
+
+  # App Runner pulls the private ECR image with this role. The application itself
+  # has no AWS instance role and cannot call AWS APIs.
+  EcrAccessRole:
+    Type: AWS::IAM::Role
+    Properties:
+      RoleName: myparcel-demo-apprunner-ecr
+      AssumeRolePolicyDocument:
+        Version: "2012-10-17"
+        Statement:
+          - Effect: Allow
+            Principal:
+              Service: build.apprunner.amazonaws.com
+            Action: sts:AssumeRole
+      ManagedPolicyArns:
+        - !Sub arn:${AWS::Partition}:iam::aws:policy/service-role/AWSAppRunnerServicePolicyForECRAccess
+
+  Service:
+    Type: AWS::AppRunner::Service
+    Properties:
+      ServiceName: myparcel-demo
+      AutoScalingConfigurationArn: !GetAtt SingleInstanceScaling.AutoScalingConfigurationArn
+      SourceConfiguration:
+        AutoDeploymentsEnabled: false
+        AuthenticationConfiguration:
+          AccessRoleArn: !GetAtt EcrAccessRole.Arn
+        ImageRepository:
+          ImageIdentifier: !Ref ImageUri
+          ImageRepositoryType: ECR
+          ImageConfiguration:
+            Port: "8000"
+            RuntimeEnvironmentVariables:
+              - Name: APP_ENV
+                Value: demo
+              - Name: DEMO_DATE
+                Value: "2026-11-20"
+              - Name: DATABASE_URL
+                Value: sqlite:////tmp/myparcel.db
+              - Name: FIXTURES_DIR
+                Value: /app/fixtures
+              - Name: SCOUT_SENT_DIR
+                Value: /tmp/mock-sent
+              - Name: SCOUT_USE_LLM
+                Value: "0"
+              - Name: CORS_ORIGINS
+                Value: !Ref CorsOrigins
+              - Name: OWNER_ACCESS_CODE
+                Value: !Ref OwnerAccessCode
+              - Name: OWNER_TOKEN
+                Value: !Ref OwnerToken
+      InstanceConfiguration:
+        Cpu: 0.25 vCPU
+        Memory: 0.5 GB
+      HealthCheckConfiguration:
+        Protocol: HTTP
+        Path: /api/health/ready
+        Interval: 10
+        Timeout: 5
+        HealthyThreshold: 1
+        UnhealthyThreshold: 5
+      Tags:
+        - Key: Project
+          Value: myparcel-demo
+        - Key: DataClass
+          Value: synthetic
+
+Outputs:
+  ServiceUrl:
+    Description: Public App Runner URL (HTTPS).
+    Value: !GetAtt Service.ServiceUrl
+  ServiceArn:
+    Description: App Runner service ARN, used by deployment and teardown commands.
+    Value: !GetAtt Service.ServiceArn

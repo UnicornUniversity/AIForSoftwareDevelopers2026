@@ -1,0 +1,18 @@
+{
+  "name": "guardrail-lab",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "GuardrailLab: a deliberately-vulnerable HR policy bot with toggleable defense layers. Demonstrates LLM failure modes, alignment, guardrails, bias, and privacy/security.",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node --env-file=.env server/server.js",
+    "dev": "node --env-file=.env --watch server/server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.1",
+    "openai": "^4.73.0"
+  }
+}

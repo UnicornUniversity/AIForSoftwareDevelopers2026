@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "myparcel-ops": {
+      "command": "C:\\path\\to\\myparcel\\backend\\.venv\\Scripts\\python.exe",
+      "args": [
+        "C:\\path\\to\\myparcel\\mcp_server\\server.py"
+      ]
+    }
+  }
+}

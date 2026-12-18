@@ -1,0 +1,275 @@
+{
+  "note": "SYNTHETIC TRAINING DATA — NOT A REAL COMPANY. Deterministic demo seed. Demo date: 2026-11-20.",
+  "demo_date": "2026-11-20",
+  "carriers": [
+    {
+      "id": "C-1",
+      "name": "Van Dijk Transport BV",
+      "city": "Rotterdam",
+      "country": "NL",
+      "contact_email": "planning@vandijktransport.test",
+      "status": "ACTIVE"
+    },
+    {
+      "id": "C-2",
+      "name": "Maas & Waal Cargo BV",
+      "city": "Nijmegen",
+      "country": "NL",
+      "contact_email": "sales@maasenwaal.test",
+      "status": "ACTIVE"
+    },
+    {
+      "id": "C-3",
+      "name": "Noordzee Groupage BV",
+      "city": "Utrecht",
+      "country": "NL",
+      "contact_email": "info@noordzeegroupage.test",
+      "status": "ACTIVE"
+    },
+    {
+      "id": "C-4",
+      "name": "Hollands Vrachtnetwerk",
+      "city": "Den Haag",
+      "country": "NL",
+      "contact_email": "dispatch@hollandsvrachtnetwerk.test",
+      "status": "ACTIVE"
+    }
+  ],
+  "capacity_offers": [
+    {
+      "id": "O-2001",
+      "carrier_id": "C-1",
+      "origin": "Prague",
+      "destination": "Rotterdam",
+      "available_from": "2026-11-23",
+      "available_to": "2026-12-05",
+      "capacity_m3": 120.0,
+      "rate_eur_per_m3": 38.0,
+      "lead_time_days": 3,
+      "groupage": true,
+      "status": "ACTIVE",
+      "source": "CONTRACT"
+    },
+    {
+      "id": "O-2002",
+      "carrier_id": "C-1",
+      "origin": "Brno",
+      "destination": "Amsterdam",
+      "available_from": "2026-11-24",
+      "available_to": "2026-12-06",
+      "capacity_m3": 90.0,
+      "rate_eur_per_m3": 40.0,
+      "lead_time_days": 3,
+      "groupage": true,
+      "status": "ACTIVE",
+      "source": "CONTRACT"
+    },
+    {
+      "id": "O-2003",
+      "carrier_id": "C-2",
+      "origin": "Prague",
+      "destination": "Rotterdam",
+      "available_from": "2026-11-25",
+      "available_to": "2026-12-04",
+      "capacity_m3": 40.0,
+      "rate_eur_per_m3": 45.0,
+      "lead_time_days": 4,
+      "groupage": true,
+      "status": "ACTIVE",
+      "source": "EMAIL"
+    },
+    {
+      "id": "O-2004",
+      "carrier_id": "C-3",
+      "origin": "Prague",
+      "destination": "Utrecht",
+      "available_from": "2026-11-27",
+      "available_to": "2026-12-06",
+      "capacity_m3": 55.0,
+      "rate_eur_per_m3": 42.0,
+      "lead_time_days": 4,
+      "groupage": true,
+      "status": "ACTIVE",
+      "source": "CONTRACT"
+    }
+  ],
+  "shipments": [
+    {
+      "id": "S-1001",
+      "public_token": "tok_9f2c7a1e4b",
+      "origin": "Prague",
+      "destination": "Amsterdam",
+      "pickup_date": "2026-11-24",
+      "pickup_window": "08:00-12:00",
+      "cargo_description": "Assembled office chairs, wrapped",
+      "volume_m3": 24.0,
+      "weight_kg": 3100.0,
+      "contact_name": "Jana Veselá",
+      "contact_email": "jana.vesela@firma-a.test",
+      "handling_notes": "Tail lift required at destination",
+      "status": "REQUESTED",
+      "created_at": "2026-11-18T09:12:00Z"
+    },
+    {
+      "id": "S-1002",
+      "public_token": "tok_3d8e5b0a6c",
+      "origin": "Brno",
+      "destination": "Amsterdam",
+      "pickup_date": "2026-11-25",
+      "pickup_window": "07:00-11:00",
+      "cargo_description": "Machine parts on four pallets",
+      "volume_m3": 36.0,
+      "weight_kg": 5400.0,
+      "contact_name": "Petr Dvořák",
+      "contact_email": "petr.dvorak@firma-b.test",
+      "handling_notes": "Forklift available at origin",
+      "status": "ASSIGNED",
+      "created_at": "2026-11-14T10:20:00Z"
+    },
+    {
+      "id": "S-1003",
+      "public_token": "tok_7a1f4c9d2e",
+      "origin": "Ostrava",
+      "destination": "Utrecht",
+      "pickup_date": "2026-11-26",
+      "pickup_window": "09:00-13:00",
+      "cargo_description": "Flat-pack furniture, six pallets",
+      "volume_m3": 18.0,
+      "weight_kg": 1900.0,
+      "contact_name": "Lucie Horáková",
+      "contact_email": "lucie.horakova@firma-c.test",
+      "handling_notes": "Call 30 minutes before arrival",
+      "status": "REQUESTED",
+      "created_at": "2026-11-19T08:45:00Z"
+    },
+    {
+      "id": "S-1004",
+      "public_token": "tok_5b0c8e3f1a",
+      "origin": "Vienna",
+      "destination": "Amsterdam",
+      "pickup_date": "2026-11-27",
+      "pickup_window": "06:00-10:00",
+      "cargo_description": "Printed brochures in cartons",
+      "volume_m3": 42.0,
+      "weight_kg": 2600.0,
+      "contact_name": "Klaus Bauer",
+      "contact_email": "klaus.bauer@firma-d.test",
+      "handling_notes": "Keep dry; no double stacking",
+      "status": "REQUESTED",
+      "created_at": "2026-11-19T15:05:00Z"
+    },
+    {
+      "id": "S-1005",
+      "public_token": "tok_2e6d9a7c4b",
+      "origin": "Kraków",
+      "destination": "Rotterdam",
+      "pickup_date": "2026-11-30",
+      "pickup_window": "08:00-12:00",
+      "cargo_description": "Steel shelving units, crated",
+      "volume_m3": 55.0,
+      "weight_kg": 7200.0,
+      "contact_name": "Anna Kowalska",
+      "contact_email": "anna.kowalska@firma-e.test",
+      "handling_notes": "Crane loading at origin",
+      "status": "REQUESTED",
+      "created_at": "2026-11-19T16:40:00Z"
+    },
+    {
+      "id": "S-1006",
+      "public_token": "tok_8c4b1f6e0d",
+      "origin": "Prague",
+      "destination": "Utrecht",
+      "pickup_date": "2026-11-19",
+      "pickup_window": "07:00-10:00",
+      "cargo_description": "Laboratory glassware, shock-sensitive",
+      "volume_m3": 12.0,
+      "weight_kg": 850.0,
+      "contact_name": "Tomáš Novotný",
+      "contact_email": "tomas.novotny@firma-f.test",
+      "handling_notes": "Fragile; no stacking",
+      "status": "IN_TRANSIT",
+      "created_at": "2026-11-12T09:30:00Z"
+    },
+    {
+      "id": "S-1007",
+      "public_token": "tok_1a7e3d5f9c",
+      "origin": "Brno",
+      "destination": "Utrecht",
+      "pickup_date": "2026-12-02",
+      "pickup_window": "08:00-12:00",
+      "cargo_description": "Bulk paper rolls on eight pallets",
+      "volume_m3": 80.0,
+      "weight_kg": 9800.0,
+      "contact_name": "Eva Svobodová",
+      "contact_email": "eva.svobodova@firma-g.test",
+      "handling_notes": "No offer expected; demonstration no-match case",
+      "status": "REQUESTED",
+      "created_at": "2026-11-19T17:10:00Z"
+    },
+    {
+      "id": "S-1008",
+      "public_token": "tok_6f0a2c8b4e",
+      "origin": "Prague",
+      "destination": "Rotterdam",
+      "pickup_date": "2026-11-11",
+      "pickup_window": "06:00-09:00",
+      "cargo_description": "Packaged food products, ambient",
+      "volume_m3": 28.0,
+      "weight_kg": 4100.0,
+      "contact_name": "Martin Černý",
+      "contact_email": "martin.cerny@firma-h.test",
+      "handling_notes": "Delivered 2026-11-14",
+      "status": "DELIVERED",
+      "created_at": "2026-11-07T11:00:00Z"
+    }
+  ],
+  "assignments": [
+    {
+      "id": "A-3001",
+      "shipment_id": "S-1002",
+      "offer_id": "O-2002",
+      "assigned_at": "2026-11-10T09:00:00Z",
+      "status": "ACTIVE"
+    },
+    {
+      "id": "A-3002",
+      "shipment_id": "S-1006",
+      "offer_id": "O-2004",
+      "assigned_at": "2026-11-12T14:30:00Z",
+      "status": "ACTIVE"
+    },
+    {
+      "id": "A-3003",
+      "shipment_id": "S-1008",
+      "offer_id": "O-2001",
+      "assigned_at": "2026-11-08T08:15:00Z",
+      "status": "COMPLETED"
+    }
+  ],
+  "audit_events": [
+    {
+      "id": "E-4001",
+      "entity_type": "shipment",
+      "entity_id": "S-1002",
+      "event": "STATUS_REQUESTED_TO_ASSIGNED",
+      "at": "2026-11-10T09:00:00Z",
+      "actor": "owner"
+    },
+    {
+      "id": "E-4002",
+      "entity_type": "shipment",
+      "entity_id": "S-1006",
+      "event": "STATUS_ASSIGNED_TO_IN_TRANSIT",
+      "at": "2026-11-18T06:45:00Z",
+      "actor": "owner"
+    },
+    {
+      "id": "E-4003",
+      "entity_type": "shipment",
+      "entity_id": "S-1008",
+      "event": "STATUS_IN_TRANSIT_TO_DELIVERED",
+      "at": "2026-11-14T15:20:00Z",
+      "actor": "owner"
+    }
+  ]
+}

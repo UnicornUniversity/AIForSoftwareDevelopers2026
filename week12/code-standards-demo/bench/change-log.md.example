@@ -1,0 +1,32 @@
+# Change-safety log — `--month YYYY-MM`
+
+Run: _date_, model: _model_, temperature: _value_.
+
+| Observation | Naive | Standard |
+| --- | --- | --- |
+| Files opened | | |
+| Files edited | | |
+| Lines added / removed | | |
+| Tests added | | |
+| Tests green afterwards | | |
+| Contract before / after | / 23 | / 23 |
+| Unrequested behaviour changes | | |
+| Asked a question? | | |
+
+## Transcript notes
+
+### Naive
+
+- Where did it look first?
+- What did it get wrong on the first attempt, if anything?
+
+### Standard
+
+- How did it find the right module?
+- Did it add a test before or after the change?
+
+## What to note
+
+- Which failure from this session maps to which numbered section of the
+  standard? (See the mapping table in `README.md`.)
+- Would a reviewer have caught the naive diff more or less easily?

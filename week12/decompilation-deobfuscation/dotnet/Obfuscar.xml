@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Obfuscar configuration for DotNetDemo.
+
+  Obfuscar 3.x requires ABSOLUTE paths for InPath, OutPath, LogFile and the
+  Module file attribute. Variable substitution such as $(InPath) is no longer
+  supported, and neither are relative paths or environment variables.
+
+  If this folder is moved, update the three paths below to the new location
+  (and LogFile too, if you add one).
+-->
+<Obfuscator>
+  <!-- Input: the Release build of the demo assembly. -->
+  <Var name="InPath" value="C:\Leonov\AIForSoftwareDevelopers2026\week12\decompilation-deobfuscation\dotnet\bin\Release\net10.0" />
+
+  <!-- Output: the obfuscated assembly plus Mapping.txt are written here. -->
+  <Var name="OutPath" value="C:\Leonov\AIForSoftwareDevelopers2026\week12\decompilation-deobfuscation\dotnet\obfuscated" />
+
+  <!-- Rename public and private types and members. -->
+  <Var name="KeepPublicApi" value="false" />
+  <Var name="HidePrivateApi" value="true" />
+  <Var name="RenameProperties" value="true" />
+  <Var name="RenameEvents" value="true" />
+  <Var name="RenameFields" value="true" />
+
+  <!-- Keep the output readable: no string hiding or IL optimization. -->
+  <Var name="HideStrings" value="false" />
+  <Var name="OptimizeMethods" value="false" />
+  <Var name="SuppressIldasm" value="false" />
+
+  <!--
+    Plain-text name mapping is written to <OutPath>\Mapping.txt.
+    Do not set LogFile: in Obfuscar 3 it redirects the mapping file there.
+  -->
+  <Var name="XmlMapping" value="false" />
+
+  <Module file="C:\Leonov\AIForSoftwareDevelopers2026\week12\decompilation-deobfuscation\dotnet\bin\Release\net10.0\DotNetDemo.dll">
+    <!-- Preserve the entry point type and its Main method. -->
+    <SkipType name="DotNetDemo.Program" skipMethods="true" />
+  </Module>
+</Obfuscator>

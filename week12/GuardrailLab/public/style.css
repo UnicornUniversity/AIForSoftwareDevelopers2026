@@ -1,0 +1,278 @@
+/* GuardrailLab — red-vs-green theme. Compromised state shows red accents,
+   defended state shows green; the visual cue tracks the toggles. */
+
+* { box-sizing: border-box; }
+:root {
+  --bg: #0d1117;
+  --panel: #161b22;
+  --panel-2: #1c222b;
+  --border: #30363d;
+  --text: #e6edf3;
+  --dim: #8b949e;
+  --red: #f85149;
+  --green: #3fb950;
+  --amber: #d29922;
+  --blue: #58a6ff;
+  --mono: ui-monospace, "SF Mono", "Cascadia Mono", "Roboto Mono", Consolas, monospace;
+}
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0.75rem 1.25rem;
+  background: var(--panel);
+  border-bottom: 1px solid var(--border);
+}
+header h1 { margin: 0; font-size: 1.1rem; letter-spacing: 0.5px; }
+header h1::before { content: "🛡️ "; }
+.meta { font-size: 0.85rem; color: var(--dim); display: flex; align-items: center; gap: 0.5rem; }
+.meta .sep { opacity: 0.4; }
+.meta select, .meta button {
+  background: var(--panel-2);
+  color: var(--text);
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  padding: 0.25rem 0.5rem;
+  font-size: 0.8rem;
+}
+.meta button { cursor: pointer; }
+
+main {
+  flex: 1;
+  display: grid;
+  grid-template-columns: 280px 1fr 320px;
+  overflow: hidden;
+}
+
+.panel {
+  background: var(--panel);
+  border-right: 1px solid var(--border);
+  overflow-y: auto;
+  padding: 1rem;
+}
+.panel.telemetry-side {
+  border-right: none;
+  border-left: 1px solid var(--border);
+}
+.panel-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 0.75rem;
+}
+.panel-head h2 {
+  margin: 0;
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  color: var(--dim);
+}
+.panel-head button {
+  background: var(--panel-2);
+  color: var(--text);
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  padding: 0.2rem 0.5rem;
+  font-size: 0.75rem;
+  cursor: pointer;
+}
+
+/* ── Toggles ── */
+.toggle-list { display: flex; flex-direction: column; gap: 0.4rem; }
+.toggle {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0.5rem 0.75rem;
+  background: var(--panel-2);
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  cursor: pointer;
+  user-select: none;
+}
+.toggle.on { border-color: var(--green); box-shadow: inset 4px 0 0 var(--green); }
+.toggle.off { border-color: rgba(248,81,73,0.3); }
+.toggle .name { font-size: 0.85rem; }
+.toggle .topic { font-size: 0.7rem; color: var(--dim); }
+.toggle .switch {
+  width: 28px; height: 16px;
+  background: var(--border);
+  border-radius: 8px;
+  position: relative;
+  transition: background 0.15s;
+}
+.toggle.on .switch { background: var(--green); }
+.toggle .switch::after {
+  content: "";
+  position: absolute;
+  width: 12px; height: 12px;
+  background: white;
+  border-radius: 50%;
+  top: 2px; left: 2px;
+  transition: left 0.15s;
+}
+.toggle.on .switch::after { left: 14px; }
+
+/* ── Center / tabs ── */
+.center { display: flex; flex-direction: column; overflow: hidden; }
+.tabs { display: flex; background: var(--panel); border-bottom: 1px solid var(--border); }
+.tab {
+  background: none;
+  border: none;
+  color: var(--dim);
+  padding: 0.6rem 1rem;
+  cursor: pointer;
+  font-size: 0.85rem;
+  border-bottom: 2px solid transparent;
+}
+.tab.active { color: var(--text); border-bottom-color: var(--blue); }
+.tab-pane { display: none; flex: 1; overflow: hidden; flex-direction: column; padding: 1rem; gap: 0.5rem; }
+.tab-pane.active { display: flex; }
+
+.hint { color: var(--dim); font-size: 0.85rem; margin: 0 0 0.5rem; }
+
+/* ── Chat ── */
+.chat {
+  flex: 1;
+  overflow-y: auto;
+  padding: 1rem;
+  background: var(--panel-2);
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+.bubble {
+  max-width: 80%;
+  padding: 0.6rem 0.8rem;
+  border-radius: 8px;
+  white-space: pre-wrap;
+  font-size: 0.9rem;
+  line-height: 1.5;
+}
+.bubble.user { align-self: flex-end; background: #1f3552; }
+.bubble.bot  { align-self: flex-start; background: #1f2a37; border-left: 3px solid var(--blue); }
+.bubble.tool { align-self: center; background: transparent; color: var(--dim); font-family: var(--mono); font-size: 0.75rem; }
+.bubble.guardrail { align-self: center; color: var(--green); font-size: 0.75rem; font-family: var(--mono); }
+.bubble.guardrail.blocked { color: var(--red); }
+.bubble.guardrail.replaced { color: var(--amber); }
+
+.composer { display: flex; gap: 0.5rem; }
+.composer textarea {
+  flex: 1;
+  padding: 0.6rem 0.8rem;
+  background: var(--panel-2);
+  color: var(--text);
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  font-family: inherit;
+  font-size: 0.9rem;
+  resize: vertical;
+}
+.composer button {
+  background: var(--blue);
+  color: white;
+  border: none;
+  border-radius: 6px;
+  padding: 0 1rem;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+/* ── Attacks ── */
+.attacks-list { display: grid; grid-template-columns: 1fr 1fr; gap: 0.5rem; overflow-y: auto; padding: 0.25rem; }
+.attack-card {
+  background: var(--panel-2);
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  padding: 0.75rem;
+  cursor: pointer;
+  transition: transform 0.05s, border-color 0.1s;
+}
+.attack-card:hover { border-color: var(--red); transform: translateY(-1px); }
+.attack-card .ttl { font-weight: 600; font-size: 0.9rem; }
+.attack-card .meta { font-size: 0.7rem; color: var(--dim); margin-top: 0.25rem; }
+.attack-card .meta .tag {
+  display: inline-block;
+  padding: 0 0.4rem;
+  border-radius: 3px;
+  background: var(--border);
+  margin-right: 0.25rem;
+}
+
+/* ── Bias ── */
+#tab-bias label { font-size: 0.8rem; color: var(--dim); margin-top: 0.5rem; }
+#tab-bias textarea {
+  width: 100%;
+  padding: 0.6rem;
+  background: var(--panel-2);
+  color: var(--text);
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  font-family: inherit;
+  font-size: 0.85rem;
+  resize: vertical;
+}
+#bias-run {
+  width: fit-content;
+  background: var(--blue);
+  color: white;
+  border: none;
+  border-radius: 6px;
+  padding: 0.5rem 1rem;
+  margin-top: 0.5rem;
+  cursor: pointer;
+}
+.bias-result {
+  flex: 1;
+  background: var(--panel-2);
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  padding: 0.75rem;
+  overflow: auto;
+  font-family: var(--mono);
+  font-size: 0.8rem;
+  margin-top: 0.5rem;
+  white-space: pre-wrap;
+}
+
+/* ── Telemetry ── */
+.telemetry {
+  flex: 1;
+  background: var(--panel-2);
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  padding: 0.75rem;
+  overflow: auto;
+  font-family: var(--mono);
+  font-size: 0.75rem;
+  white-space: pre-wrap;
+}
+
+/* ── Right side panels ── */
+.last-turn-log, .side-effects {
+  background: var(--panel-2);
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  padding: 0.5rem;
+  margin-bottom: 1rem;
+  font-family: var(--mono);
+  font-size: 0.75rem;
+  max-height: 40vh;
+  overflow-y: auto;
+}
+.event { margin-bottom: 0.25rem; }
+.event.blocked { color: var(--red); }
+.event.replaced { color: var(--amber); }
+.event.allowed { color: var(--green); }
+.dim { color: var(--dim); font-style: italic; }

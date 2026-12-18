@@ -1,0 +1,26 @@
+# Keep the backend image context limited to what it needs. The Private Assistant,
+# local data, web/mobile sources, docs and runtime state are never copied into AWS.
+.git
+.github
+.claude
+.idea
+.venv
+**/.venv
+**/__pycache__
+**/.pytest_cache
+**/.ruff_cache
+**/*.pyc
+**/node_modules
+web
+mobile
+private_assistant
+docs
+prompts
+meetings
+scripts
+*.db
+*.sqlite
+*.sqlite3
+.env
+.env.*
+fixtures/simulated-emails/mock-sent

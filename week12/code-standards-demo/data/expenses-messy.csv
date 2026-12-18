@@ -1,0 +1,7 @@
+date,description,category,amount
+2024-03-01,Lunch,meals,18.40
+2024-03-02,"Taxi, airport",transport,55.00
+2024-03-03,Hotel,"lodging",210.00
+2024-03-04,Bad amount row,meals,abc
+2024-03-05,Three decimal places,meals,2.675
+2024-03-06,,meals,9.00

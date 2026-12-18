@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Ant build for the Java decompilation/obfuscation lab.
+
+  yGuard is an Ant task, so this file bundles the whole pipeline:
+  compile -> jar -> obfuscate -> run.
+
+  Requirements:
+    - JDK 8+ (tested with JDK 21)
+    - Apache Ant 1.10.x            (C:\Tools\Ant\bin\ant.bat)
+    - yGuard 5.0.0                 (C:\Tools\yGuard\yguard-5.0.0.jar)
+
+  Run from this directory:
+    C:\Tools\Ant\bin\ant.bat obfuscate
+
+  Override the yGuard jar location if it lives elsewhere:
+    C:\Tools\Ant\bin\ant.bat -Dyguard.jar=D:\tools\yguard-5.0.0.jar obfuscate
+-->
+<project name="decompilation-java" default="obfuscate" basedir=".">
+
+  <!-- yGuard release and where its jar is installed. -->
+  <property name="yguard.version" value="5.0.0" />
+  <property name="yguard.jar" value="C:/Tools/yGuard/yguard-${yguard.version}.jar" />
+
+  <!-- Layout. -->
+  <property name="build.dir" value="${basedir}/build" />
+  <property name="classes.dir" value="${build.dir}/classes" />
+  <property name="unobfuscated.jar" value="${build.dir}/demo-unobfuscated.jar" />
+  <property name="obfuscated.dir" value="${basedir}/obfuscated" />
+  <property name="obfuscated.jar" value="${obfuscated.dir}/demo.jar" />
+  <property name="main.class" value="Main" />
+
+  <target name="clean" description="Remove build and obfuscated output">
+    <delete dir="${build.dir}" />
+    <delete dir="${obfuscated.dir}" />
+  </target>
+
+  <target name="compile" description="Compile all sources into build/classes">
+    <mkdir dir="${classes.dir}" />
+    <javac srcdir="${basedir}"
+           destdir="${classes.dir}"
+           release="8"
+           debug="true"
+           includeantruntime="false">
+      <include name="*.java" />
+    </javac>
+  </target>
+
+  <target name="jar" depends="compile" description="Package the unobfuscated jar">
+    <jar destfile="${unobfuscated.jar}" basedir="${classes.dir}">
+      <manifest>
+        <attribute name="Main-Class" value="${main.class}" />
+      </manifest>
+    </jar>
+  </target>
+
+  <target name="obfuscate" depends="jar" description="Obfuscate the jar with yGuard">
+    <mkdir dir="${obfuscated.dir}" />
+    <taskdef name="yguard"
+             classname="com.yworks.yguard.YGuardTask"
+             classpath="${yguard.jar}" />
+    <yguard>
+      <inoutpair in="${unobfuscated.jar}" out="${obfuscated.jar}" />
+
+      <!--
+        Rename packages, classes, methods and fields.
+        mainclass keeps the entry-point class and its main(String[]) method,
+        and lets yGuard update the jar's Main-Class manifest attribute.
+        The mapping is written to obfuscated/yguard-mapping.xml.
+      -->
+      <rename mainclass="${main.class}"
+              logfile="${obfuscated.dir}/yguard-mapping.xml" />
+    </yguard>
+  </target>
+
+  <target name="run" depends="obfuscate" description="Run the obfuscated jar">
+    <java jar="${obfuscated.jar}" fork="true" />
+  </target>
+
+</project>

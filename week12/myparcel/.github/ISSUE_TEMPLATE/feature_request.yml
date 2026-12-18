@@ -1,0 +1,60 @@
+name: Feature request
+description: Propose a scoped change to the MyParcel demo.
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Keep requests aligned with the project charter: synthetic data only, no real
+        outreach, no cloud processing of private documents, and human approval for
+        destructive or deploy actions.
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem or teaching goal
+      description: What should the demo teach or make possible that it does not today?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed change
+      description: Describe the smallest change that solves the problem.
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Acceptance criteria
+      description: How will we know it works? Note which tests or commands should change.
+      placeholder: |
+        - [ ] ...
+        - [ ] ...
+    validations:
+      required: true
+  - type: dropdown
+    id: component
+    attributes:
+      label: Component
+      options:
+        - Backend API
+        - Web portal
+        - Android owner app
+        - Private Business Assistant
+        - Partner Scout
+        - Scripts / documentation
+        - Cross-cutting
+    validations:
+      required: true
+  - type: checkboxes
+    id: guardrails
+    attributes:
+      label: Guardrail impact
+      options:
+        - label: This does not add real people, companies, live scraping, real email or real carrier contact.
+          required: true
+        - label: This does not send private document contents to a cloud service.
+          required: true
+        - label: This does not require a secret in the repository or a paid API key for the demo path.
+          required: true
